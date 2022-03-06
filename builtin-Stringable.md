@@ -24,7 +24,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 

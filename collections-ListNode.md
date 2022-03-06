@@ -80,11 +80,11 @@ new ref create(
 ```
 #### Parameters
 
-*   item: (A | [None](builtin-None.md) val) = reference
+*   item: (A | [None](builtin-None) val) = reference
 
 #### Returns
 
-* [ListNode](collections-ListNode.md)\[A\] ref^
+* [ListNode](collections-ListNode)\[A\] ref^
 
 ---
 
@@ -123,7 +123,7 @@ fun ref update(
 ```
 #### Parameters
 
-*   value: (A | [None](builtin-None.md) val)
+*   value: (A | [None](builtin-None) val)
 
 #### Returns
 
@@ -166,11 +166,11 @@ fun ref prepend(
 ```
 #### Parameters
 
-*   that: [ListNode](collections-ListNode.md)\[A\] ref
+*   that: [ListNode](collections-ListNode)\[A\] ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -192,11 +192,11 @@ fun ref append(
 ```
 #### Parameters
 
-*   that: [ListNode](collections-ListNode.md)\[A\] ref
+*   that: [ListNode](collections-ListNode)\[A\] ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -216,7 +216,7 @@ fun ref remove()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -234,7 +234,7 @@ fun box has_prev()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -252,7 +252,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -270,7 +270,7 @@ fun box prev()
 
 #### Returns
 
-* (this->[ListNode](collections-ListNode.md)\[A\] ref | [None](builtin-None.md) val)
+* (this->[ListNode](collections-ListNode)\[A\] ref | [None](builtin-None) val)
 
 ---
 
@@ -288,7 +288,7 @@ fun box next()
 
 #### Returns
 
-* (this->[ListNode](collections-ListNode.md)\[A\] ref | [None](builtin-None.md) val)
+* (this->[ListNode](collections-ListNode)\[A\] ref | [None](builtin-None) val)
 
 ---
 

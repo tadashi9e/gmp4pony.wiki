@@ -1,4 +1,4 @@
-# MinHeap\[A: [Comparable](builtin-Comparable.md)\[A\] #read\]
+# MinHeap\[A: [Comparable](builtin-Comparable)\[A\] #read\]
 <span class="source-link">[[Source]](src/collections/heap.md#L2)</span>
 ```pony
 type MinHeap[A: Comparable[A] #read] is
@@ -7,7 +7,7 @@ type MinHeap[A: Comparable[A] #read] is
 
 #### Type Alias For
 
-* [BinaryHeap](collections-BinaryHeap.md)\[A, [MinHeapPriority](collections-MinHeapPriority.md)\[A\] val\] ref
+* [BinaryHeap](collections-BinaryHeap)\[A, [MinHeapPriority](collections-MinHeapPriority)\[A\] val\] ref
 
 ---
 

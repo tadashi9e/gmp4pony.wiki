@@ -1,4 +1,4 @@
-# MapKeys\[K: K, V: V, H: [HashFunction](collections-HashFunction.md)\[K\] val, M: [HashMap](collections-HashMap.md)\[K, V, H\] #read\]
+# MapKeys\[K: K, V: V, H: [HashFunction](collections-HashFunction)\[K\] val, M: [HashMap](collections-HashMap)\[K, V, H\] #read\]
 <span class="source-link">[[Source]](src/collections/map.md#L388)</span>
 
 An iterator over the keys in a map.
@@ -11,7 +11,7 @@ class ref MapKeys[K: K, V: V, H: HashFunction[K] val, M: HashMap[K, V, H] #read]
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[M->K\] ref
+* [Iterator](builtin-Iterator)\[M->K\] ref
 
 ---
 
@@ -35,7 +35,7 @@ new ref create(
 
 #### Returns
 
-* [MapKeys](collections-MapKeys.md)\[K, V, H, M\] ref^
+* [MapKeys](collections-MapKeys)\[K, V, H, M\] ref^
 
 ---
 
@@ -56,7 +56,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

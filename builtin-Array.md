@@ -91,7 +91,7 @@ class ref Array[A: A] is
 
 #### Implements
 
-* [Seq](builtin-Seq.md)\[A\] ref
+* [Seq](builtin-Seq)\[A\] ref
 
 ---
 
@@ -111,11 +111,11 @@ new ref create(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val = 0
+*   len: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Array](builtin-Array.md)\[A\] ref^
+* [Array](builtin-Array)\[A\] ref^
 
 ---
 
@@ -135,11 +135,11 @@ new ref init(
 #### Parameters
 
 *   from: A^
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [Array](builtin-Array.md)\[A\] ref^
+* [Array](builtin-Array)\[A\] ref^
 
 ---
 
@@ -160,13 +160,13 @@ new ref from_cpointer(
 ```
 #### Parameters
 
-*   ptr: [Pointer](builtin-Pointer.md)\[A\] ref
-*   len: [USize](builtin-USize.md) val
-*   alloc: [USize](builtin-USize.md) val = 0
+*   ptr: [Pointer](builtin-Pointer)\[A\] ref
+*   len: [USize](builtin-USize) val
+*   alloc: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Array](builtin-Array.md)\[A\] ref^
+* [Array](builtin-Array)\[A\] ref^
 
 ---
 
@@ -186,11 +186,11 @@ fun box cpointer(
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val = 0
+*   offset: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[A\] tag
+* [Pointer](builtin-Pointer)\[A\] tag
 
 ---
 
@@ -208,7 +208,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -226,7 +226,7 @@ fun box space()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -245,11 +245,11 @@ fun ref reserve(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -268,11 +268,11 @@ fun ref compact()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### undefined\[optional B: (A & [Real](builtin-Real.md)\[B\] val & ([I8](builtin-I8.md) val | [I16](builtin-I16.md) val | [I32](builtin-I32.md) val | [I64](builtin-I64.md) val | [I128](builtin-I128.md) val | [ILong](builtin-ILong.md) val | [ISize](builtin-ISize.md) val | [U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val | [F32](builtin-F32.md) val | [F64](builtin-F64.md) val))\]
+### undefined\[optional B: (A & [Real](builtin-Real)\[B\] val & ([I8](builtin-I8) val | [I16](builtin-I16) val | [I32](builtin-I32) val | [I64](builtin-I64) val | [I128](builtin-I128) val | [ILong](builtin-ILong) val | [ISize](builtin-ISize) val | [U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val | [F32](builtin-F32) val | [F64](builtin-F64) val))\]
 <span class="source-link">[[Source]](src/builtin/array.md#L205)</span>
 
 
@@ -292,15 +292,15 @@ fun ref undefined[optional B: (A & Real[B] val & (I8 val | I16 val | I32 val |
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### read_u8\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### read_u8\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L213)</span>
 
 
@@ -314,15 +314,15 @@ fun box read_u8[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
+*   offset: [USize](builtin-USize) val
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
-### read_u16\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### read_u16\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L223)</span>
 
 
@@ -336,15 +336,15 @@ fun box read_u16[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
+*   offset: [USize](builtin-USize) val
 
 #### Returns
 
-* [U16](builtin-U16.md) val ?
+* [U16](builtin-U16) val ?
 
 ---
 
-### read_u32\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### read_u32\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L234)</span>
 
 
@@ -358,15 +358,15 @@ fun box read_u32[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
+*   offset: [USize](builtin-USize) val
 
 #### Returns
 
-* [U32](builtin-U32.md) val ?
+* [U32](builtin-U32) val ?
 
 ---
 
-### read_u64\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### read_u64\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L245)</span>
 
 
@@ -380,15 +380,15 @@ fun box read_u64[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
+*   offset: [USize](builtin-USize) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val ?
+* [U64](builtin-U64) val ?
 
 ---
 
-### read_u128\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### read_u128\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L256)</span>
 
 
@@ -402,11 +402,11 @@ fun box read_u128[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
+*   offset: [USize](builtin-USize) val
 
 #### Returns
 
-* [U128](builtin-U128.md) val ?
+* [U128](builtin-U128) val ?
 
 ---
 
@@ -424,7 +424,7 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -432,7 +432,7 @@ fun box apply(
 
 ---
 
-### update_u8\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### update_u8\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L277)</span>
 
 
@@ -447,16 +447,16 @@ fun ref update_u8[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
-*   value: [U8](builtin-U8.md) val
+*   offset: [USize](builtin-USize) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
-### update_u16\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### update_u16\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L287)</span>
 
 
@@ -471,16 +471,16 @@ fun ref update_u16[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
-*   value: [U16](builtin-U16.md) val
+*   offset: [USize](builtin-USize) val
+*   value: [U16](builtin-U16) val
 
 #### Returns
 
-* [U16](builtin-U16.md) val ?
+* [U16](builtin-U16) val ?
 
 ---
 
-### update_u32\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### update_u32\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L298)</span>
 
 
@@ -495,16 +495,16 @@ fun ref update_u32[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
-*   value: [U32](builtin-U32.md) val
+*   offset: [USize](builtin-USize) val
+*   value: [U32](builtin-U32) val
 
 #### Returns
 
-* [U32](builtin-U32.md) val ?
+* [U32](builtin-U32) val ?
 
 ---
 
-### update_u64\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### update_u64\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L309)</span>
 
 
@@ -519,16 +519,16 @@ fun ref update_u64[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
-*   value: [U64](builtin-U64.md) val
+*   offset: [USize](builtin-USize) val
+*   value: [U64](builtin-U64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val ?
+* [U64](builtin-U64) val ?
 
 ---
 
-### update_u128\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### update_u128\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L320)</span>
 
 
@@ -543,12 +543,12 @@ fun ref update_u128[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val
-*   value: [U128](builtin-U128.md) val
+*   offset: [USize](builtin-USize) val
+*   value: [U128](builtin-U128) val
 
 #### Returns
 
-* [U128](builtin-U128.md) val ?
+* [U128](builtin-U128) val ?
 
 ---
 
@@ -567,7 +567,7 @@ fun ref update(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 *   value: A
 
 #### Returns
@@ -605,12 +605,12 @@ fun ref insert(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 *   value: A
 
 #### Returns
 
-* [None](builtin-None.md) val ?
+* [None](builtin-None) val ?
 
 ---
 
@@ -631,7 +631,7 @@ fun ref delete(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -654,11 +654,11 @@ fun ref truncate(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -678,12 +678,12 @@ fun ref trim_in_place(
 ```
 #### Parameters
 
-*   from: [USize](builtin-USize.md) val = 0
-*   to: [USize](builtin-USize.md) val = call
+*   from: [USize](builtin-USize) val = 0
+*   to: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -704,16 +704,16 @@ fun val trim(
 ```
 #### Parameters
 
-*   from: [USize](builtin-USize.md) val = 0
-*   to: [USize](builtin-USize.md) val = call
+*   from: [USize](builtin-USize) val = 0
+*   to: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [Array](builtin-Array.md)\[A\] val
+* [Array](builtin-Array)\[A\] val
 
 ---
 
-### chop\[optional B: (A & [Any](builtin-Any.md) #send)\]
+### chop\[optional B: (A & [Any](builtin-Any) #send)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L440)</span>
 
 
@@ -749,11 +749,11 @@ fun iso chop[optional B: (A & Any #send)](
 ```
 #### Parameters
 
-*   split_point: [USize](builtin-USize.md) val
+*   split_point: [USize](builtin-USize) val
 
 #### Returns
 
-* ([Array](builtin-Array.md)\[A\] iso^ , [Array](builtin-Array.md)\[A\] iso^)
+* ([Array](builtin-Array)\[A\] iso^ , [Array](builtin-Array)\[A\] iso^)
 
 ---
 
@@ -777,15 +777,15 @@ fun iso unchop(
 ```
 #### Parameters
 
-*   b: [Array](builtin-Array.md)\[A\] iso
+*   b: [Array](builtin-Array)\[A\] iso
 
 #### Returns
 
-* (([Array](builtin-Array.md)\[A\] iso^ , [Array](builtin-Array.md)\[A\] iso^) | [Array](builtin-Array.md)\[A\] iso^)
+* (([Array](builtin-Array)\[A\] iso^ , [Array](builtin-Array)\[A\] iso^) | [Array](builtin-Array)\[A\] iso^)
 
 ---
 
-### copy_from\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### copy_from\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L527)</span>
 
 
@@ -803,14 +803,14 @@ fun ref copy_from[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   src: [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box
-*   src_idx: [USize](builtin-USize.md) val
-*   dst_idx: [USize](builtin-USize.md) val
-*   len: [USize](builtin-USize.md) val
+*   src: [Array](builtin-Array)\[[U8](builtin-U8) val\] box
+*   src_idx: [USize](builtin-USize) val
+*   dst_idx: [USize](builtin-USize) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -831,14 +831,14 @@ fun box copy_to(
 ```
 #### Parameters
 
-*   dst: [Array](builtin-Array.md)\[this->A!\] ref
-*   src_idx: [USize](builtin-USize.md) val
-*   dst_idx: [USize](builtin-USize.md) val
-*   len: [USize](builtin-USize.md) val
+*   dst: [Array](builtin-Array)\[this->A!\] ref
+*   src_idx: [USize](builtin-USize) val
+*   dst_idx: [USize](builtin-USize) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -857,12 +857,12 @@ fun ref remove(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
-*   n: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
+*   n: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -880,11 +880,11 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### push_u8\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### push_u8\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L576)</span>
 
 
@@ -898,15 +898,15 @@ fun ref push_u8[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   value: [U8](builtin-U8.md) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### push_u16\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### push_u16\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L585)</span>
 
 
@@ -920,15 +920,15 @@ fun ref push_u16[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   value: [U16](builtin-U16.md) val
+*   value: [U16](builtin-U16) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### push_u32\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### push_u32\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L594)</span>
 
 
@@ -942,15 +942,15 @@ fun ref push_u32[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   value: [U32](builtin-U32.md) val
+*   value: [U32](builtin-U32) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### push_u64\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### push_u64\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L603)</span>
 
 
@@ -964,15 +964,15 @@ fun ref push_u64[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   value: [U64](builtin-U64.md) val
+*   value: [U64](builtin-U64) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### push_u128\[optional B: (A & [Real](builtin-Real.md)\[B\] val & [U8](builtin-U8.md) val)\]
+### push_u128\[optional B: (A & [Real](builtin-Real)\[B\] val & [U8](builtin-U8) val)\]
 <span class="source-link">[[Source]](src/builtin/array.md#L612)</span>
 
 
@@ -986,11 +986,11 @@ fun ref push_u128[optional B: (A & Real[B] val & U8 val)](
 ```
 #### Parameters
 
-*   value: [U128](builtin-U128.md) val
+*   value: [U128](builtin-U128) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1012,7 +1012,7 @@ fun ref push(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1053,7 +1053,7 @@ fun ref unshift(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1092,13 +1092,13 @@ fun ref append(
 ```
 #### Parameters
 
-*   seq: ([ReadSeq](builtin-ReadSeq.md)\[A\] box & [ReadElement](builtin-ReadElement.md)\[A^\] box)
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   seq: ([ReadSeq](builtin-ReadSeq)\[A\] box & [ReadElement](builtin-ReadElement)\[A^\] box)
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1119,13 +1119,13 @@ fun ref concat(
 ```
 #### Parameters
 
-*   iter: [Iterator](builtin-Iterator.md)\[A^\] ref
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   iter: [Iterator](builtin-Iterator)\[A^\] ref
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1154,13 +1154,13 @@ fun box find(
 #### Parameters
 
 *   value: A!
-*   offset: [USize](builtin-USize.md) val = 0
-*   nth: [USize](builtin-USize.md) val = 0
+*   offset: [USize](builtin-USize) val = 0
+*   nth: [USize](builtin-USize) val = 0
 *   predicate: {(box->A!, box->A!): Bool}[A] val = lambda
 
 #### Returns
 
-* [USize](builtin-USize.md) val ?
+* [USize](builtin-USize) val ?
 
 ---
 
@@ -1187,7 +1187,7 @@ fun box contains(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1215,13 +1215,13 @@ fun box rfind(
 #### Parameters
 
 *   value: A!
-*   offset: [USize](builtin-USize.md) val = call
-*   nth: [USize](builtin-USize.md) val = 0
+*   offset: [USize](builtin-USize) val = call
+*   nth: [USize](builtin-USize) val = 0
 *   predicate: {(box->A!, box->A!): Bool}[A] val = lambda
 
 #### Returns
 
-* [USize](builtin-USize.md) val ?
+* [USize](builtin-USize) val ?
 
 ---
 
@@ -1241,7 +1241,7 @@ fun box clone()
 
 #### Returns
 
-* [Array](builtin-Array.md)\[this->A!\] ref^
+* [Array](builtin-Array)\[this->A!\] ref^
 
 ---
 
@@ -1264,13 +1264,13 @@ fun box slice(
 ```
 #### Parameters
 
-*   from: [USize](builtin-USize.md) val = 0
-*   to: [USize](builtin-USize.md) val = call
-*   step: [USize](builtin-USize.md) val = 1
+*   from: [USize](builtin-USize) val = 0
+*   to: [USize](builtin-USize) val = call
+*   step: [USize](builtin-USize) val = 1
 
 #### Returns
 
-* [Array](builtin-Array.md)\[this->A!\] ref^
+* [Array](builtin-Array)\[this->A!\] ref^
 
 ---
 
@@ -1292,11 +1292,11 @@ fun box permute(
 ```
 #### Parameters
 
-*   indices: [Iterator](builtin-Iterator.md)\[[USize](builtin-USize.md) val\] ref
+*   indices: [Iterator](builtin-Iterator)\[[USize](builtin-USize) val\] ref
 
 #### Returns
 
-* [Array](builtin-Array.md)\[this->A!\] ref^ ?
+* [Array](builtin-Array)\[this->A!\] ref^ ?
 
 ---
 
@@ -1316,7 +1316,7 @@ fun box reverse()
 
 #### Returns
 
-* [Array](builtin-Array.md)\[this->A!\] ref^
+* [Array](builtin-Array)\[this->A!\] ref^
 
 ---
 
@@ -1334,7 +1334,7 @@ fun ref reverse_in_place()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1354,12 +1354,12 @@ fun ref swap_elements(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
-*   j: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
+*   j: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val ?
+* [None](builtin-None) val ?
 
 ---
 
@@ -1377,7 +1377,7 @@ fun box keys()
 
 #### Returns
 
-* [ArrayKeys](builtin-ArrayKeys.md)\[A, this->[Array](builtin-Array.md)\[A\] ref\] ref^
+* [ArrayKeys](builtin-ArrayKeys)\[A, this->[Array](builtin-Array)\[A\] ref\] ref^
 
 ---
 
@@ -1395,7 +1395,7 @@ fun box values()
 
 #### Returns
 
-* [ArrayValues](builtin-ArrayValues.md)\[A, this->[Array](builtin-Array.md)\[A\] ref\] ref^
+* [ArrayValues](builtin-ArrayValues)\[A, this->[Array](builtin-Array)\[A\] ref\] ref^
 
 ---
 
@@ -1413,7 +1413,7 @@ fun box pairs()
 
 #### Returns
 
-* [ArrayPairs](builtin-ArrayPairs.md)\[A, this->[Array](builtin-Array.md)\[A\] ref\] ref^
+* [ArrayPairs](builtin-ArrayPairs)\[A, this->[Array](builtin-Array)\[A\] ref\] ref^
 
 ---
 

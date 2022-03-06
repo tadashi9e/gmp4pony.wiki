@@ -21,7 +21,7 @@ fun box values()
 
 #### Returns
 
-* [Iterator](builtin-Iterator.md)\[(this->[String](builtin-String.md) box | this->[Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)\] ref
+* [Iterator](builtin-Iterator)\[(this->[String](builtin-String) box | this->[Array](builtin-Array)\[[U8](builtin-U8) val\] box)\] ref
 
 ---
 

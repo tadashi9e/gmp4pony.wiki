@@ -24,11 +24,11 @@ fun ref apply(
 ```
 #### Parameters
 
-*   data: [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] iso
+*   data: [Array](builtin-Array)\[[U8](builtin-U8) val\] iso
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -46,7 +46,7 @@ fun ref dispose()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 

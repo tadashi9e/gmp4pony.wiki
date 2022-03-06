@@ -1,4 +1,4 @@
-# Equatable\[A: [Equatable](builtin-Equatable.md)\[A\] #read\]
+# Equatable\[A: [Equatable](builtin-Equatable)\[A\] #read\]
 <span class="source-link">[[Source]](src/builtin/compare.md#L18)</span>
 ```pony
 interface ref Equatable[A: Equatable[A] #read]
@@ -21,7 +21,7 @@ fun box eq(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -40,7 +40,7 @@ fun box ne(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

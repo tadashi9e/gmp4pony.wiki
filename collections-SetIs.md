@@ -7,7 +7,7 @@ type SetIs[A: A] is
 
 #### Type Alias For
 
-* [HashSet](collections-HashSet.md)\[A, [HashIs](collections-HashIs.md)\[A!\] val\] ref
+* [HashSet](collections-HashSet)\[A, [HashIs](collections-HashIs)\[A!\] val\] ref
 
 ---
 

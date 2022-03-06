@@ -1591,7 +1591,7 @@ actor Main
   fun f32(offset: ISize = 0): F32 ? =>
     """
     Convert this string starting at the given offset
-    to a 32-bit floating point number ([F32](builtin-F32.md)).
+    to a 32-bit floating point number ([F32](builtin-F32)).
 
     This method errors if this string cannot be parsed to a float,
     if the result would over- or underflow,
@@ -1624,7 +1624,7 @@ actor Main
   fun f64(offset: ISize = 0): F64 ? =>
     """
     Convert this string starting at the given offset
-    to a 64-bit floating point number ([F64](builtin-F64.md)).
+    to a 64-bit floating point number ([F64](builtin-F64)).
 
     This method errors if this string cannot be parsed to a float,
     if the result would over- or underflow,

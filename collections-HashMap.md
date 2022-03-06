@@ -1,4 +1,4 @@
-# HashMap\[K: K, V: V, H: [HashFunction](collections-HashFunction.md)\[K\] val\]
+# HashMap\[K: K, V: V, H: [HashFunction](collections-HashFunction)\[K\] val\]
 <span class="source-link">[[Source]](src/collections/map.md#L15)</span>
 
 A quadratic probing hash map. Resize occurs at a load factor of 0.75. A
@@ -27,11 +27,11 @@ new ref create(
 ```
 #### Parameters
 
-*   prealloc: [USize](builtin-USize.md) val = 6
+*   prealloc: [USize](builtin-USize) val = 6
 
 #### Returns
 
-* [HashMap](collections-HashMap.md)\[K, V, H\] ref^
+* [HashMap](collections-HashMap)\[K, V, H\] ref^
 
 ---
 
@@ -51,7 +51,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -70,7 +70,7 @@ fun box space()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -117,7 +117,7 @@ fun ref update(
 
 #### Returns
 
-* (V^ | [None](builtin-None.md) val)
+* (V^ | [None](builtin-None) val)
 
 ---
 
@@ -290,7 +290,7 @@ fun box contains(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -308,15 +308,15 @@ fun ref concat(
 ```
 #### Parameters
 
-*   iter: [Iterator](builtin-Iterator.md)\[(K^ , V^)\] ref
+*   iter: [Iterator](builtin-Iterator)\[(K^ , V^)\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### add\[optional H2: [HashFunction](collections-HashFunction.md)\[this->K!\] val\]
+### add\[optional H2: [HashFunction](collections-HashFunction)\[this->K!\] val\]
 <span class="source-link">[[Source]](src/collections/map.md#L245)</span>
 
 
@@ -336,11 +336,11 @@ fun box add[optional H2: HashFunction[this->K!] val](
 
 #### Returns
 
-* [HashMap](collections-HashMap.md)\[this->K!, this->V!, H2\] ref^
+* [HashMap](collections-HashMap)\[this->K!, this->V!, H2\] ref^
 
 ---
 
-### sub\[optional H2: [HashFunction](collections-HashFunction.md)\[this->K!\] val\]
+### sub\[optional H2: [HashFunction](collections-HashFunction)\[this->K!\] val\]
 <span class="source-link">[[Source]](src/collections/map.md#L257)</span>
 
 
@@ -358,7 +358,7 @@ fun box sub[optional H2: HashFunction[this->K!] val](
 
 #### Returns
 
-* [HashMap](collections-HashMap.md)\[this->K!, this->V!, H2\] ref^
+* [HashMap](collections-HashMap)\[this->K!, this->V!, H2\] ref^
 
 ---
 
@@ -377,11 +377,11 @@ fun box next_index(
 ```
 #### Parameters
 
-*   prev: [USize](builtin-USize.md) val = call
+*   prev: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [USize](builtin-USize.md) val ?
+* [USize](builtin-USize) val ?
 
 ---
 
@@ -400,7 +400,7 @@ fun box index(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -422,11 +422,11 @@ fun ref compact()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### clone\[optional H2: [HashFunction](collections-HashFunction.md)\[this->K!\] val\]
+### clone\[optional H2: [HashFunction](collections-HashFunction)\[this->K!\] val\]
 <span class="source-link">[[Source]](src/collections/map.md#L292)</span>
 
 
@@ -441,7 +441,7 @@ fun box clone[optional H2: HashFunction[this->K!] val]()
 
 #### Returns
 
-* [HashMap](collections-HashMap.md)\[this->K!, this->V!, H2\] ref^
+* [HashMap](collections-HashMap)\[this->K!, this->V!, H2\] ref^
 
 ---
 
@@ -459,7 +459,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -477,7 +477,7 @@ fun box keys()
 
 #### Returns
 
-* [MapKeys](collections-MapKeys.md)\[K, V, H, this->[HashMap](collections-HashMap.md)\[K, V, H\] ref\] ref^
+* [MapKeys](collections-MapKeys)\[K, V, H, this->[HashMap](collections-HashMap)\[K, V, H\] ref\] ref^
 
 ---
 
@@ -495,7 +495,7 @@ fun box values()
 
 #### Returns
 
-* [MapValues](collections-MapValues.md)\[K, V, H, this->[HashMap](collections-HashMap.md)\[K, V, H\] ref\] ref^
+* [MapValues](collections-MapValues)\[K, V, H, this->[HashMap](collections-HashMap)\[K, V, H\] ref\] ref^
 
 ---
 
@@ -513,7 +513,7 @@ fun box pairs()
 
 #### Returns
 
-* [MapPairs](collections-MapPairs.md)\[K, V, H, this->[HashMap](collections-HashMap.md)\[K, V, H\] ref\] ref^
+* [MapPairs](collections-MapPairs)\[K, V, H, this->[HashMap](collections-HashMap)\[K, V, H\] ref\] ref^
 
 ---
 

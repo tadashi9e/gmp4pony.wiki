@@ -1,4 +1,4 @@
-# HashEq64\[A: ([Hashable64](collections-Hashable64.md) #read & [Equatable](builtin-Equatable.md)\[A\] #read)\]
+# HashEq64\[A: ([Hashable64](collections-Hashable64) #read & [Equatable](builtin-Equatable)\[A\] #read)\]
 <span class="source-link">[[Source]](src/collections/hashable.md#L74)</span>
 ```pony
 primitive val HashEq64[A: (Hashable64 #read & Equatable[A] #read)] is
@@ -7,7 +7,7 @@ primitive val HashEq64[A: (Hashable64 #read & Equatable[A] #read)] is
 
 #### Implements
 
-* [HashFunction64](collections-HashFunction64.md)\[A\] val
+* [HashFunction64](collections-HashFunction64)\[A\] val
 
 ---
 
@@ -24,7 +24,7 @@ new val create()
 
 #### Returns
 
-* [HashEq64](collections-HashEq64.md)\[A\] val^
+* [HashEq64](collections-HashEq64)\[A\] val^
 
 ---
 
@@ -48,7 +48,7 @@ fun box hash64(
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -72,7 +72,7 @@ fun box eq(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -87,11 +87,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [HashEq64](collections-HashEq64.md)\[A\] val
+*   that: [HashEq64](collections-HashEq64)\[A\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

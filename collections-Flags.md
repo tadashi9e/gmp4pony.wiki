@@ -1,4 +1,4 @@
-# Flags\[A: [Flag](collections-Flag.md)\[B\] val, optional B: (([U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val) & [Integer](builtin-Integer.md)\[B\] val)\]
+# Flags\[A: [Flag](collections-Flag)\[B\] val, optional B: (([U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val) & [Integer](builtin-Integer)\[B\] val)\]
 <span class="source-link">[[Source]](src/collections/flag.md#L9)</span>
 
 Flags is a set of flags. The flags that are recognised should be passed as
@@ -27,7 +27,7 @@ class ref Flags[A: Flag[B] val, optional B: ((U8 val | U16 val | U32 val |
 
 #### Implements
 
-* [Comparable](builtin-Comparable.md)\[[Flags](collections-Flags.md)\[A, B\] box\] ref
+* [Comparable](builtin-Comparable)\[[Flags](collections-Flags)\[A, B\] box\] ref
 
 ---
 
@@ -52,7 +52,7 @@ new iso create(
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -94,7 +94,7 @@ fun box apply(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -112,7 +112,7 @@ fun ref all()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -130,7 +130,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -152,7 +152,7 @@ fun ref set(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -174,7 +174,7 @@ fun ref unset(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -196,7 +196,7 @@ fun ref flip(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -214,11 +214,11 @@ fun ref union(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -236,11 +236,11 @@ fun ref intersect(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -258,11 +258,11 @@ fun ref difference(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -280,11 +280,11 @@ fun ref remove(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -306,7 +306,7 @@ fun box add(
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -328,7 +328,7 @@ fun box sub(
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -346,11 +346,11 @@ fun box op_or(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -368,11 +368,11 @@ fun box op_and(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -390,11 +390,11 @@ fun box op_xor(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -412,11 +412,11 @@ fun box without(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -434,7 +434,7 @@ fun box clone()
 
 #### Returns
 
-* [Flags](collections-Flags.md)\[A, B\] iso^
+* [Flags](collections-Flags)\[A, B\] iso^
 
 ---
 
@@ -452,11 +452,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -475,11 +475,11 @@ fun box lt(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -499,11 +499,11 @@ fun box le(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -523,11 +523,11 @@ fun box gt(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -547,11 +547,11 @@ fun box ge(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -566,11 +566,11 @@ fun box compare(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 
@@ -585,11 +585,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [Flags](collections-Flags.md)\[A, B\] box
+*   that: [Flags](collections-Flags)\[A, B\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

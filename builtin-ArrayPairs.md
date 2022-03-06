@@ -1,4 +1,4 @@
-# ArrayPairs\[A: A, B: [Array](builtin-Array.md)\[A\] #read\]
+# ArrayPairs\[A: A, B: [Array](builtin-Array)\[A\] #read\]
 <span class="source-link">[[Source]](src/builtin/array.md#L976)</span>
 ```pony
 class ref ArrayPairs[A: A, B: Array[A] #read] is
@@ -7,7 +7,7 @@ class ref ArrayPairs[A: A, B: Array[A] #read] is
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[([USize](builtin-USize.md) val , B->A)\] ref
+* [Iterator](builtin-Iterator)\[([USize](builtin-USize) val , B->A)\] ref
 
 ---
 
@@ -28,7 +28,7 @@ new ref create(
 
 #### Returns
 
-* [ArrayPairs](builtin-ArrayPairs.md)\[A, B\] ref^
+* [ArrayPairs](builtin-ArrayPairs)\[A, B\] ref^
 
 ---
 
@@ -45,7 +45,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -60,7 +60,7 @@ fun ref next()
 
 #### Returns
 
-* ([USize](builtin-USize.md) val , B->A) ?
+* ([USize](builtin-USize) val , B->A) ?
 
 ---
 

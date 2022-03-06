@@ -31,11 +31,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [AmbientAuth](builtin-AmbientAuth.md) val
+*   that: [AmbientAuth](builtin-AmbientAuth) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -50,11 +50,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [AmbientAuth](builtin-AmbientAuth.md) val
+*   that: [AmbientAuth](builtin-AmbientAuth) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

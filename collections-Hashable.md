@@ -21,7 +21,7 @@ fun box hash()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 

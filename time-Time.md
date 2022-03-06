@@ -21,7 +21,7 @@ new val create()
 
 #### Returns
 
-* [Time](time-Time.md) val^
+* [Time](time-Time) val^
 
 ---
 
@@ -42,7 +42,7 @@ fun box now()
 
 #### Returns
 
-* ([I64](builtin-I64.md) val , [I64](builtin-I64.md) val)
+* ([I64](builtin-I64) val , [I64](builtin-I64) val)
 
 ---
 
@@ -60,7 +60,7 @@ fun box seconds()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -78,7 +78,7 @@ fun box millis()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -96,7 +96,7 @@ fun box micros()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -114,7 +114,7 @@ fun box nanos()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -133,7 +133,7 @@ fun box cycles()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -153,7 +153,7 @@ fun box perf_begin()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -173,7 +173,7 @@ fun box perf_end()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -188,11 +188,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [Time](time-Time.md) val
+*   that: [Time](time-Time) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -207,11 +207,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [Time](time-Time.md) val
+*   that: [Time](time-Time) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

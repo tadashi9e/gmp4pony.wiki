@@ -13,7 +13,7 @@ class XorShift128Plus is Random
 
   new from_u64(x: U64 = 5489) =>
     """
-    Use seed x to seed a [SplitMix64](random-SplitMix64.md) and use this to
+    Use seed x to seed a [SplitMix64](random-SplitMix64) and use this to
     initialize the 128 bits of state.
     """
     let sm = SplitMix64(x)

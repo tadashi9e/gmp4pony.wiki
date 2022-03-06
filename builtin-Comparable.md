@@ -1,4 +1,4 @@
-# Comparable\[A: [Comparable](builtin-Comparable.md)\[A\] #read\]
+# Comparable\[A: [Comparable](builtin-Comparable)\[A\] #read\]
 <span class="source-link">[[Source]](src/builtin/compare.md#L22)</span>
 ```pony
 interface ref Comparable[A: Comparable[A] #read] is
@@ -7,7 +7,7 @@ interface ref Comparable[A: Comparable[A] #read] is
 
 #### Implements
 
-* [Equatable](builtin-Equatable.md)\[A\] ref
+* [Equatable](builtin-Equatable)\[A\] ref
 
 ---
 
@@ -28,7 +28,7 @@ fun box lt(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -47,7 +47,7 @@ fun box le(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -66,7 +66,7 @@ fun box ge(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -85,7 +85,7 @@ fun box gt(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -104,7 +104,7 @@ fun box compare(
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 
@@ -123,7 +123,7 @@ fun box eq(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -142,7 +142,7 @@ fun box ne(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

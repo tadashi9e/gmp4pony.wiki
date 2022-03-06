@@ -1,4 +1,4 @@
-# Integer\[A: [Integer](builtin-Integer.md)\[A\] val\]
+# Integer\[A: [Integer](builtin-Integer)\[A\] val\]
 <span class="source-link">[[Source]](src/builtin/real.md#L213)</span>
 ```pony
 trait val Integer[A: Integer[A] val] is
@@ -7,7 +7,7 @@ trait val Integer[A: Integer[A] val] is
 
 #### Implements
 
-* [Real](builtin-Real.md)\[A\] val
+* [Real](builtin-Real)\[A\] val
 
 ---
 
@@ -28,11 +28,11 @@ new val create(
 
 #### Returns
 
-* [Real](builtin-Real.md)\[A\] val^
+* [Real](builtin-Real)\[A\] val^
 
 ---
 
-### from\[B: (([I8](builtin-I8.md) val | [I16](builtin-I16.md) val | [I32](builtin-I32.md) val | [I64](builtin-I64.md) val | [I128](builtin-I128.md) val | [ILong](builtin-ILong.md) val | [ISize](builtin-ISize.md) val | [U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val | [F32](builtin-F32.md) val | [F64](builtin-F64.md) val) & [Real](builtin-Real.md)\[B\] val)\]
+### from\[B: (([I8](builtin-I8) val | [I16](builtin-I16) val | [I32](builtin-I32) val | [I64](builtin-I64) val | [I128](builtin-I128) val | [ILong](builtin-ILong) val | [ISize](builtin-ISize) val | [U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val | [F32](builtin-F32) val | [F64](builtin-F64) val) & [Real](builtin-Real)\[B\] val)\]
 <span class="source-link">[[Source]](src/builtin/real.md#L137)</span>
 
 
@@ -52,7 +52,7 @@ new val from[B: ((I8 val | I16 val | I32 val |
 
 #### Returns
 
-* [Real](builtin-Real.md)\[A\] val^
+* [Real](builtin-Real)\[A\] val^
 
 ---
 
@@ -67,7 +67,7 @@ new val min_value()
 
 #### Returns
 
-* [Real](builtin-Real.md)\[A\] val^
+* [Real](builtin-Real)\[A\] val^
 
 ---
 
@@ -82,7 +82,7 @@ new val max_value()
 
 #### Returns
 
-* [Real](builtin-Real.md)\[A\] val^
+* [Real](builtin-Real)\[A\] val^
 
 ---
 
@@ -521,7 +521,7 @@ fun box addc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -543,7 +543,7 @@ fun box subc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -565,7 +565,7 @@ fun box mulc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -587,7 +587,7 @@ fun box divc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -611,7 +611,7 @@ fun box remc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -633,7 +633,7 @@ fun box fldc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -657,7 +657,7 @@ fun box modc(
 
 #### Returns
 
-* (A , [Bool](builtin-Bool.md) val)
+* (A , [Bool](builtin-Bool) val)
 
 ---
 
@@ -949,7 +949,7 @@ fun box eq(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -968,7 +968,7 @@ fun box ne(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -987,7 +987,7 @@ fun box lt(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1006,7 +1006,7 @@ fun box le(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1025,7 +1025,7 @@ fun box ge(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1044,7 +1044,7 @@ fun box gt(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1097,7 +1097,7 @@ fun box hash()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1112,7 +1112,7 @@ fun box hash64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1127,7 +1127,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1142,7 +1142,7 @@ fun box i8()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1157,7 +1157,7 @@ fun box i16()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -1172,7 +1172,7 @@ fun box i32()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -1187,7 +1187,7 @@ fun box i64()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -1202,7 +1202,7 @@ fun box i128()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -1217,7 +1217,7 @@ fun box ilong()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -1232,7 +1232,7 @@ fun box isize()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
@@ -1247,7 +1247,7 @@ fun box u8()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -1262,7 +1262,7 @@ fun box u16()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -1277,7 +1277,7 @@ fun box u32()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -1292,7 +1292,7 @@ fun box u64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1307,7 +1307,7 @@ fun box u128()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -1322,7 +1322,7 @@ fun box ulong()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -1337,7 +1337,7 @@ fun box usize()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1352,7 +1352,7 @@ fun box f32()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1367,7 +1367,7 @@ fun box f64()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -1382,7 +1382,7 @@ fun box i8_unsafe()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1397,7 +1397,7 @@ fun box i16_unsafe()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -1412,7 +1412,7 @@ fun box i32_unsafe()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -1427,7 +1427,7 @@ fun box i64_unsafe()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -1442,7 +1442,7 @@ fun box i128_unsafe()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -1457,7 +1457,7 @@ fun box ilong_unsafe()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -1472,7 +1472,7 @@ fun box isize_unsafe()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
@@ -1487,7 +1487,7 @@ fun box u8_unsafe()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -1502,7 +1502,7 @@ fun box u16_unsafe()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -1517,7 +1517,7 @@ fun box u32_unsafe()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -1532,7 +1532,7 @@ fun box u64_unsafe()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1547,7 +1547,7 @@ fun box u128_unsafe()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -1562,7 +1562,7 @@ fun box ulong_unsafe()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -1577,7 +1577,7 @@ fun box usize_unsafe()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1592,7 +1592,7 @@ fun box f32_unsafe()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1607,7 +1607,7 @@ fun box f64_unsafe()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -1626,7 +1626,7 @@ fun box compare(
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 

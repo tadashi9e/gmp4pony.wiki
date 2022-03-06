@@ -1,4 +1,4 @@
-# BinaryHeap\[A: [Comparable](builtin-Comparable.md)\[A\] #read, P: (_BinaryHeapPriority[A] val & ([MinHeapPriority](collections-MinHeapPriority.md)\[A\] val | [MaxHeapPriority](collections-MaxHeapPriority.md)\[A\] val))\]
+# BinaryHeap\[A: [Comparable](builtin-Comparable)\[A\] #read, P: (_BinaryHeapPriority[A] val & ([MinHeapPriority](collections-MinHeapPriority)\[A\] val | [MaxHeapPriority](collections-MaxHeapPriority)\[A\] val))\]
 <span class="source-link">[[Source]](src/collections/heap.md#L5)</span>
 
 A priority queue implemented as a binary heap. The `BinaryHeapPriority` type
@@ -25,11 +25,11 @@ new ref create(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [BinaryHeap](collections-BinaryHeap.md)\[A, P\] ref^
+* [BinaryHeap](collections-BinaryHeap)\[A, P\] ref^
 
 ---
 
@@ -49,7 +49,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -67,7 +67,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -111,7 +111,7 @@ fun ref push(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -154,13 +154,13 @@ fun ref append(
 ```
 #### Parameters
 
-*   seq: ([ReadSeq](builtin-ReadSeq.md)\[A\] box & [ReadElement](builtin-ReadElement.md)\[A^\] box)
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   seq: ([ReadSeq](builtin-ReadSeq)\[A\] box & [ReadElement](builtin-ReadElement)\[A^\] box)
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -180,13 +180,13 @@ fun ref concat(
 ```
 #### Parameters
 
-*   iter: [Iterator](builtin-Iterator.md)\[A^\] ref
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   iter: [Iterator](builtin-Iterator)\[A^\] ref
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -205,7 +205,7 @@ fun box values()
 
 #### Returns
 
-* [ArrayValues](builtin-ArrayValues.md)\[A, this->[Array](builtin-Array.md)\[A\] ref\] ref^
+* [ArrayValues](builtin-ArrayValues)\[A, this->[Array](builtin-Array)\[A\] ref\] ref^
 
 ---
 

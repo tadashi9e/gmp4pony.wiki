@@ -11,7 +11,7 @@ actor tag Timers is
 
 #### Implements
 
-* [AsioEventNotify](builtin-AsioEventNotify.md) tag
+* [AsioEventNotify](builtin-AsioEventNotify) tag
 
 ---
 
@@ -34,11 +34,11 @@ new tag create(
 ```
 #### Parameters
 
-*   slop: [USize](builtin-USize.md) val = 20
+*   slop: [USize](builtin-USize) val = 20
 
 #### Returns
 
-* [Timers](time-Timers.md) tag^
+* [Timers](time-Timers) tag^
 
 ---
 
@@ -58,7 +58,7 @@ be apply(
 ```
 #### Parameters
 
-*   timer: [Timer](time-Timer.md) iso
+*   timer: [Timer](time-Timer) iso
 
 ---
 
@@ -75,7 +75,7 @@ be cancel(
 ```
 #### Parameters
 
-*   timer: [Timer](time-Timer.md) tag
+*   timer: [Timer](time-Timer) tag
 
 ---
 

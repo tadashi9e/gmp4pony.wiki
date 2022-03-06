@@ -24,7 +24,7 @@ new ref create()
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref^
+* [Mpf](gmp-Mpf) ref^
 
 ---
 
@@ -42,11 +42,11 @@ new ref from_u64(
 ```
 #### Parameters
 
-*   u: [U64](builtin-U64.md) val
+*   u: [U64](builtin-U64) val
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref^
+* [Mpf](gmp-Mpf) ref^
 
 ---
 
@@ -64,11 +64,11 @@ new ref from_i64(
 ```
 #### Parameters
 
-*   i: [I64](builtin-I64.md) val
+*   i: [I64](builtin-I64) val
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref^
+* [Mpf](gmp-Mpf) ref^
 
 ---
 
@@ -86,11 +86,11 @@ new ref from_f64(
 ```
 #### Parameters
 
-*   double: [F64](builtin-F64.md) val
+*   double: [F64](builtin-F64) val
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref^
+* [Mpf](gmp-Mpf) ref^
 
 ---
 
@@ -108,11 +108,11 @@ new ref from_mpz(
 ```
 #### Parameters
 
-*   mpz: [Mpz](gmp-Mpz.md) ref
+*   mpz: [Mpz](gmp-Mpz) ref
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref^
+* [Mpf](gmp-Mpf) ref^
 
 ---
 
@@ -131,12 +131,12 @@ new ref from_string(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) val
-*   base: [I32](builtin-I32.md) val = 10
+*   s: [String](builtin-String) val
+*   base: [I32](builtin-I32) val = 10
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref^
+* [Mpf](gmp-Mpf) ref^
 
 ---
 
@@ -156,7 +156,7 @@ fun box cpointer()
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[[None](builtin-None.md) val\] tag
+* [Pointer](builtin-Pointer)\[[None](builtin-None) val\] tag
 
 ---
 
@@ -174,7 +174,7 @@ fun box i64()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -192,7 +192,7 @@ fun box u64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -210,7 +210,7 @@ fun box f64()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -230,13 +230,13 @@ fun box format(
 ```
 #### Parameters
 
-*   bufSize: [USize](builtin-USize.md) val = 100
-*   pattern: [String](builtin-String.md) val = "%Ff"
-*   base: [I32](builtin-I32.md) val = 10
+*   bufSize: [USize](builtin-USize) val = 100
+*   pattern: [String](builtin-String) val = "%Ff"
+*   base: [I32](builtin-I32) val = 10
 
 #### Returns
 
-* [String](builtin-String.md) ref
+* [String](builtin-String) ref
 
 ---
 
@@ -256,13 +256,13 @@ fun box string(
 ```
 #### Parameters
 
-*   bufSize: [USize](builtin-USize.md) val = 100
-*   pattern: [String](builtin-String.md) val = "%Ff"
-*   base: [I32](builtin-I32.md) val = 10
+*   bufSize: [USize](builtin-USize) val = 100
+*   pattern: [String](builtin-String) val = "%Ff"
+*   base: [I32](builtin-I32) val = 10
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -280,7 +280,7 @@ fun box neg()
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref
+* [Mpf](gmp-Mpf) ref
 
 ---
 
@@ -298,11 +298,11 @@ fun box add(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref
+* [Mpf](gmp-Mpf) ref
 
 ---
 
@@ -320,11 +320,11 @@ fun box sub(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref
+* [Mpf](gmp-Mpf) ref
 
 ---
 
@@ -342,11 +342,11 @@ fun box mul(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref
+* [Mpf](gmp-Mpf) ref
 
 ---
 
@@ -364,11 +364,11 @@ fun box div(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref
+* [Mpf](gmp-Mpf) ref
 
 ---
 
@@ -386,7 +386,7 @@ fun box sqrt()
 
 #### Returns
 
-* [Mpf](gmp-Mpf.md) ref
+* [Mpf](gmp-Mpf) ref
 
 ---
 
@@ -404,11 +404,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -426,11 +426,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -448,11 +448,11 @@ fun box lt(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -470,11 +470,11 @@ fun box le(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -492,11 +492,11 @@ fun box gt(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -514,11 +514,11 @@ fun box ge(
 ```
 #### Parameters
 
-*   other: [Mpf](gmp-Mpf.md) ref
+*   other: [Mpf](gmp-Mpf) ref
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

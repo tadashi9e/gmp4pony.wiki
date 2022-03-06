@@ -1,4 +1,4 @@
-# MaxHeapPriority\[A: [Comparable](builtin-Comparable.md)\[A\] #read\]
+# MaxHeapPriority\[A: [Comparable](builtin-Comparable)\[A\] #read\]
 <span class="source-link">[[Source]](src/collections/heap.md#L143)</span>
 ```pony
 primitive val MaxHeapPriority[A: Comparable[A] #read] is
@@ -24,7 +24,7 @@ new val create()
 
 #### Returns
 
-* [MaxHeapPriority](collections-MaxHeapPriority.md)\[A\] val^
+* [MaxHeapPriority](collections-MaxHeapPriority)\[A\] val^
 
 ---
 
@@ -47,7 +47,7 @@ fun box apply(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -62,11 +62,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [MaxHeapPriority](collections-MaxHeapPriority.md)\[A\] val
+*   that: [MaxHeapPriority](collections-MaxHeapPriority)\[A\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -81,11 +81,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [MaxHeapPriority](collections-MaxHeapPriority.md)\[A\] val
+*   that: [MaxHeapPriority](collections-MaxHeapPriority)\[A\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

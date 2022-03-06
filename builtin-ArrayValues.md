@@ -1,4 +1,4 @@
-# ArrayValues\[A: A, B: [Array](builtin-Array.md)\[A\] #read\]
+# ArrayValues\[A: A, B: [Array](builtin-Array)\[A\] #read\]
 <span class="source-link">[[Source]](src/builtin/array.md#L958)</span>
 ```pony
 class ref ArrayValues[A: A, B: Array[A] #read] is
@@ -7,7 +7,7 @@ class ref ArrayValues[A: A, B: Array[A] #read] is
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[B->A\] ref
+* [Iterator](builtin-Iterator)\[B->A\] ref
 
 ---
 
@@ -28,7 +28,7 @@ new ref create(
 
 #### Returns
 
-* [ArrayValues](builtin-ArrayValues.md)\[A, B\] ref^
+* [ArrayValues](builtin-ArrayValues)\[A, B\] ref^
 
 ---
 
@@ -45,7 +45,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -75,7 +75,7 @@ fun ref rewind()
 
 #### Returns
 
-* [ArrayValues](builtin-ArrayValues.md)\[A, B\] ref
+* [ArrayValues](builtin-ArrayValues)\[A, B\] ref
 
 ---
 

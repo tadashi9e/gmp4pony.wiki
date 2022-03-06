@@ -7,7 +7,7 @@ primitive val Bool is
 
 #### Implements
 
-* [Stringable](builtin-Stringable.md) box
+* [Stringable](builtin-Stringable) box
 
 ---
 
@@ -24,11 +24,11 @@ new val create(
 ```
 #### Parameters
 
-*   from: [Bool](builtin-Bool.md) val
+*   from: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val^
+* [Bool](builtin-Bool) val^
 
 ---
 
@@ -45,11 +45,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   y: [Bool](builtin-Bool.md) val
+*   y: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -64,11 +64,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   y: [Bool](builtin-Bool.md) val
+*   y: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -83,11 +83,11 @@ fun box op_and(
 ```
 #### Parameters
 
-*   y: [Bool](builtin-Bool.md) val
+*   y: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -102,11 +102,11 @@ fun box op_or(
 ```
 #### Parameters
 
-*   y: [Bool](builtin-Bool.md) val
+*   y: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -121,11 +121,11 @@ fun box op_xor(
 ```
 #### Parameters
 
-*   y: [Bool](builtin-Bool.md) val
+*   y: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -140,7 +140,7 @@ fun box op_not()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -155,7 +155,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 

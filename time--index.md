@@ -6,9 +6,9 @@ dealing with dates and times, and scheduling tasks.
 
 ## Public Types
 
-* [actor Timers](time-Timers.md)
-* [interface TimerNotify](time-TimerNotify.md)
-* [class Timer](time-Timer.md)
-* [primitive Time](time-Time.md)
-* [class PosixDate](time-PosixDate.md)
-* [primitive Nanos](time-Nanos.md)
+* [actor Timers](time-Timers)
+* [interface TimerNotify](time-TimerNotify)
+* [class Timer](time-Timer)
+* [primitive Time](time-Time)
+* [class PosixDate](time-PosixDate)
+* [primitive Nanos](time-Nanos)

@@ -17,7 +17,7 @@ fun box apply()
 
 #### Returns
 
-* [None](builtin-None.md) val ?
+* [None](builtin-None) val ?
 
 ---
 

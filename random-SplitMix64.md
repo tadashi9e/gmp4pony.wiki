@@ -6,7 +6,7 @@ using only 64 bit of state, as detailed at:
 
 http://xoshiro.di.unimi.it/ and http://gee.cs.oswego.edu/dl/papers/oopsla14.pdf
 
-Using [XorOshiro128StarStar](random-XorOshiro128StarStar.md) or [XorOshiro128Plus](random-XorOshiro128Plus.md)
+Using [XorOshiro128StarStar](random-XorOshiro128StarStar) or [XorOshiro128Plus](random-XorOshiro128Plus)
 should be prefered unless using only 64 bit of state is a requirement.
 
 
@@ -17,7 +17,7 @@ class ref SplitMix64 is
 
 #### Implements
 
-* [Random](random-Random.md) ref
+* [Random](random-Random) ref
 
 ---
 
@@ -34,11 +34,11 @@ new ref from_u64(
 ```
 #### Parameters
 
-*   x: [U64](builtin-U64.md) val = 5489
+*   x: [U64](builtin-U64) val = 5489
 
 #### Returns
 
-* [SplitMix64](random-SplitMix64.md) ref^
+* [SplitMix64](random-SplitMix64) ref^
 
 ---
 
@@ -57,12 +57,12 @@ new ref create(
 ```
 #### Parameters
 
-*   x: [U64](builtin-U64.md) val = 5489
-*   y: [U64](builtin-U64.md) val = 0
+*   x: [U64](builtin-U64) val = 5489
+*   y: [U64](builtin-U64) val = 0
 
 #### Returns
 
-* [SplitMix64](random-SplitMix64.md) ref^
+* [SplitMix64](random-SplitMix64) ref^
 
 ---
 
@@ -79,7 +79,7 @@ fun ref next()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -94,7 +94,7 @@ fun tag has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -109,7 +109,7 @@ fun ref u8()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -124,7 +124,7 @@ fun ref u16()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -139,7 +139,7 @@ fun ref u32()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -154,7 +154,7 @@ fun ref u64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -169,7 +169,7 @@ fun ref u128()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -184,7 +184,7 @@ fun ref ulong()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -199,7 +199,7 @@ fun ref usize()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -214,7 +214,7 @@ fun ref i8()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -229,7 +229,7 @@ fun ref i16()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -244,7 +244,7 @@ fun ref i32()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -259,7 +259,7 @@ fun ref i64()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -274,7 +274,7 @@ fun ref i128()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -289,7 +289,7 @@ fun ref ilong()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -304,11 +304,11 @@ fun ref isize()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
-### int_fp_mult\[optional N: (([U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val) & [Real](builtin-Real.md)\[N\] val)\]
+### int_fp_mult\[optional N: (([U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val) & [Real](builtin-Real)\[N\] val)\]
 
 
 
@@ -329,7 +329,7 @@ fun ref int_fp_mult[optional N: ((U8 val | U16 val | U32 val |
 
 ---
 
-### int\[optional N: (([U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val) & [Real](builtin-Real.md)\[N\] val)\]
+### int\[optional N: (([U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val) & [Real](builtin-Real)\[N\] val)\]
 
 
 
@@ -350,7 +350,7 @@ fun ref int[optional N: ((U8 val | U16 val | U32 val |
 
 ---
 
-### int_unbiased\[optional N: (([U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val) & [Real](builtin-Real.md)\[N\] val)\]
+### int_unbiased\[optional N: (([U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val) & [Real](builtin-Real)\[N\] val)\]
 
 
 
@@ -382,7 +382,7 @@ fun ref real()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -397,11 +397,11 @@ fun ref shuffle[A: A](
 ```
 #### Parameters
 
-*   array: [Array](builtin-Array.md)\[A\] ref
+*   array: [Array](builtin-Array)\[A\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 

@@ -1,4 +1,4 @@
-# MapPairs\[K: K, V: V, H: [HashFunction](collections-HashFunction.md)\[K\] val, M: [HashMap](collections-HashMap.md)\[K, V, H\] #read\]
+# MapPairs\[K: K, V: V, H: [HashFunction](collections-HashFunction)\[K\] val, M: [HashMap](collections-HashMap)\[K, V, H\] #read\]
 <span class="source-link">[[Source]](src/collections/map.md#L450)</span>
 
 An iterator over the keys and values in a map.
@@ -11,7 +11,7 @@ class ref MapPairs[K: K, V: V, H: HashFunction[K] val, M: HashMap[K, V, H] #read
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[(M->K , M->V)\] ref
+* [Iterator](builtin-Iterator)\[(M->K , M->V)\] ref
 
 ---
 
@@ -35,7 +35,7 @@ new ref create(
 
 #### Returns
 
-* [MapPairs](collections-MapPairs.md)\[K, V, H, M\] ref^
+* [MapPairs](collections-MapPairs)\[K, V, H, M\] ref^
 
 ---
 
@@ -56,7 +56,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

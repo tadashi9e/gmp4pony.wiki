@@ -13,7 +13,7 @@ class XorOshiro128Plus is Random
 
   new from_u64(x: U64 = 5489) =>
     """
-    Use seed x to seed a [SplitMix64](random-SplitMix64.md) and use this to
+    Use seed x to seed a [SplitMix64](random-SplitMix64) and use this to
     initialize the 128 bits of state.
     """
     let sm = SplitMix64(x)
@@ -48,7 +48,7 @@ class XorOshiro128StarStar is Random
 
   http://xoshiro.di.unimi.it/
 
-  This Rand implementation is slightly slower than [XorOshiro128Plus](random-XorOshiro128Plus.md)
+  This Rand implementation is slightly slower than [XorOshiro128Plus](random-XorOshiro128Plus)
   but does not exhibit "mild dependencies in Hamming weights" (the lower four bits might fail linearity tests).
   """
 
@@ -57,7 +57,7 @@ class XorOshiro128StarStar is Random
 
   new from_u64(x: U64 = 5489) =>
     """
-    Use seed x to seed a [SplitMix64](random-SplitMix64.md) and use this to
+    Use seed x to seed a [SplitMix64](random-SplitMix64) and use this to
     initialize the 128 bits of state.
     """
     let sm = SplitMix64(x)

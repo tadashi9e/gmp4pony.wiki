@@ -1,4 +1,4 @@
-# MaxHeap\[A: [Comparable](builtin-Comparable.md)\[A\] #read\]
+# MaxHeap\[A: [Comparable](builtin-Comparable)\[A\] #read\]
 <span class="source-link">[[Source]](src/collections/heap.md#L3)</span>
 ```pony
 type MaxHeap[A: Comparable[A] #read] is
@@ -7,7 +7,7 @@ type MaxHeap[A: Comparable[A] #read] is
 
 #### Type Alias For
 
-* [BinaryHeap](collections-BinaryHeap.md)\[A, [MaxHeapPriority](collections-MaxHeapPriority.md)\[A\] val\] ref
+* [BinaryHeap](collections-BinaryHeap)\[A, [MaxHeapPriority](collections-MaxHeapPriority)\[A\] val\] ref
 
 ---
 

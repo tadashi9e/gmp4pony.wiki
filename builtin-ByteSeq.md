@@ -7,7 +7,7 @@ type ByteSeq is
 
 #### Type Alias For
 
-* ([String](builtin-String.md) val | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] val)
+* ([String](builtin-String) val | [Array](builtin-Array)\[[U8](builtin-U8) val\] val)
 
 ---
 

@@ -27,7 +27,7 @@ fun box name()
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -46,7 +46,7 @@ fun box exclusion_group()
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -65,11 +65,11 @@ fun ref apply(
 ```
 #### Parameters
 
-*   h: [TestHelper](ponytest-TestHelper.md) val
+*   h: [TestHelper](ponytest-TestHelper) val
 
 #### Returns
 
-* [None](builtin-None.md) val ?
+* [None](builtin-None) val ?
 
 ---
 
@@ -91,11 +91,11 @@ fun ref timed_out(
 ```
 #### Parameters
 
-*   h: [TestHelper](ponytest-TestHelper.md) val
+*   h: [TestHelper](ponytest-TestHelper) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -114,11 +114,11 @@ fun ref set_up(
 ```
 #### Parameters
 
-*   h: [TestHelper](ponytest-TestHelper.md) val
+*   h: [TestHelper](ponytest-TestHelper) val
 
 #### Returns
 
-* [None](builtin-None.md) val ?
+* [None](builtin-None) val ?
 
 ---
 
@@ -138,11 +138,11 @@ fun ref tear_down(
 ```
 #### Parameters
 
-*   h: [TestHelper](ponytest-TestHelper.md) val
+*   h: [TestHelper](ponytest-TestHelper) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -161,7 +161,7 @@ fun box label()
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 

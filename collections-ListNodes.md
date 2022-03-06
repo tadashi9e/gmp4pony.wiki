@@ -1,4 +1,4 @@
-# ListNodes\[A: A, N: [ListNode](collections-ListNode.md)\[A\] #read\]
+# ListNodes\[A: A, N: [ListNode](collections-ListNode)\[A\] #read\]
 <span class="source-link">[[Source]](src/collections/list.md#L899)</span>
 
 Iterate over the nodes in a `List`.
@@ -11,7 +11,7 @@ class ref ListNodes[A: A, N: ListNode[A] #read] is
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[N\] ref
+* [Iterator](builtin-Iterator)\[N\] ref
 
 ---
 
@@ -35,12 +35,12 @@ new ref create(
 ```
 #### Parameters
 
-*   head: (N | [None](builtin-None.md) val)
-*   reverse: [Bool](builtin-Bool.md) val = false
+*   head: (N | [None](builtin-None) val)
+*   reverse: [Bool](builtin-Bool) val = false
 
 #### Returns
 
-* [ListNodes](collections-ListNodes.md)\[A, N\] ref^
+* [ListNodes](collections-ListNodes)\[A, N\] ref^
 
 ---
 
@@ -60,7 +60,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

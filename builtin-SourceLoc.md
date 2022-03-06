@@ -24,7 +24,7 @@ fun box file()
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -42,7 +42,7 @@ fun box type_name()
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -60,7 +60,7 @@ fun box method_name()
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -79,7 +79,7 @@ fun box line()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -98,7 +98,7 @@ fun box pos()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 

@@ -50,9 +50,9 @@ class val String is
 
 #### Implements
 
-* [Seq](builtin-Seq.md)\[[U8](builtin-U8.md) val\] ref
-* [Comparable](builtin-Comparable.md)\[[String](builtin-String.md) box\] ref
-* [Stringable](builtin-Stringable.md) box
+* [Seq](builtin-Seq)\[[U8](builtin-U8) val\] ref
+* [Comparable](builtin-Comparable)\[[String](builtin-String) box\] ref
+* [Stringable](builtin-Stringable) box
 
 ---
 
@@ -72,11 +72,11 @@ new ref create(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val = 0
+*   len: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [String](builtin-String.md) ref^
+* [String](builtin-String) ref^
 
 ---
 
@@ -94,11 +94,11 @@ new val from_array(
 ```
 #### Parameters
 
-*   data: [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] val
+*   data: [Array](builtin-Array)\[[U8](builtin-U8) val\] val
 
 #### Returns
 
-* [String](builtin-String.md) val^
+* [String](builtin-String) val^
 
 ---
 
@@ -116,11 +116,11 @@ new iso from_iso_array(
 ```
 #### Parameters
 
-*   data: [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] iso
+*   data: [Array](builtin-Array)\[[U8](builtin-U8) val\] iso
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -143,13 +143,13 @@ new ref from_cpointer(
 ```
 #### Parameters
 
-*   str: [Pointer](builtin-Pointer.md)\[[U8](builtin-U8.md) val\] ref
-*   len: [USize](builtin-USize.md) val
-*   alloc: [USize](builtin-USize.md) val = 0
+*   str: [Pointer](builtin-Pointer)\[[U8](builtin-U8) val\] ref
+*   len: [USize](builtin-USize) val
+*   alloc: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [String](builtin-String.md) ref^
+* [String](builtin-String) ref^
 
 ---
 
@@ -174,11 +174,11 @@ new ref from_cstring(
 ```
 #### Parameters
 
-*   str: [Pointer](builtin-Pointer.md)\[[U8](builtin-U8.md) val\] ref
+*   str: [Pointer](builtin-Pointer)\[[U8](builtin-U8) val\] ref
 
 #### Returns
 
-* [String](builtin-String.md) ref^
+* [String](builtin-String) ref^
 
 ---
 
@@ -197,12 +197,12 @@ new ref copy_cpointer(
 ```
 #### Parameters
 
-*   str: [Pointer](builtin-Pointer.md)\[[U8](builtin-U8.md) val\] box
-*   len: [USize](builtin-USize.md) val
+*   str: [Pointer](builtin-Pointer)\[[U8](builtin-U8) val\] box
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [String](builtin-String.md) ref^
+* [String](builtin-String) ref^
 
 ---
 
@@ -223,11 +223,11 @@ new ref copy_cstring(
 ```
 #### Parameters
 
-*   str: [Pointer](builtin-Pointer.md)\[[U8](builtin-U8.md) val\] box
+*   str: [Pointer](builtin-Pointer)\[[U8](builtin-U8) val\] box
 
 #### Returns
 
-* [String](builtin-String.md) ref^
+* [String](builtin-String) ref^
 
 ---
 
@@ -245,11 +245,11 @@ new ref from_utf32(
 ```
 #### Parameters
 
-*   value: [U32](builtin-U32.md) val
+*   value: [U32](builtin-U32) val
 
 #### Returns
 
-* [String](builtin-String.md) ref^
+* [String](builtin-String) ref^
 
 ---
 
@@ -269,11 +269,11 @@ fun ref push_utf32(
 ```
 #### Parameters
 
-*   value: [U32](builtin-U32.md) val
+*   value: [U32](builtin-U32) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -291,11 +291,11 @@ fun box cpointer(
 ```
 #### Parameters
 
-*   offset: [USize](builtin-USize.md) val = 0
+*   offset: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[[U8](builtin-U8.md) val\] tag
+* [Pointer](builtin-Pointer)\[[U8](builtin-U8) val\] tag
 
 ---
 
@@ -317,7 +317,7 @@ fun box cstring()
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[[U8](builtin-U8.md) val\] tag
+* [Pointer](builtin-Pointer)\[[U8](builtin-U8) val\] tag
 
 ---
 
@@ -335,7 +335,7 @@ fun val array()
 
 #### Returns
 
-* [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] val
+* [Array](builtin-Array)\[[U8](builtin-U8) val\] val
 
 ---
 
@@ -353,7 +353,7 @@ fun iso iso_array()
 
 #### Returns
 
-* [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] iso^
+* [Array](builtin-Array)\[[U8](builtin-U8) val\] iso^
 
 ---
 
@@ -371,7 +371,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -391,12 +391,12 @@ fun box codepoints(
 ```
 #### Parameters
 
-*   from: [ISize](builtin-ISize.md) val = 0
-*   to: [ISize](builtin-ISize.md) val = call
+*   from: [ISize](builtin-ISize) val = 0
+*   to: [ISize](builtin-ISize) val = call
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -414,7 +414,7 @@ fun box space()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -433,11 +433,11 @@ fun ref reserve(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -456,7 +456,7 @@ fun ref compact()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -476,7 +476,7 @@ fun ref recalc()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -497,11 +497,11 @@ fun ref truncate(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -522,12 +522,12 @@ fun ref trim_in_place(
 ```
 #### Parameters
 
-*   from: [USize](builtin-USize.md) val = 0
-*   to: [USize](builtin-USize.md) val = call
+*   from: [USize](builtin-USize) val = 0
+*   to: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -548,12 +548,12 @@ fun val trim(
 ```
 #### Parameters
 
-*   from: [USize](builtin-USize.md) val = 0
-*   to: [USize](builtin-USize.md) val = call
+*   from: [USize](builtin-USize) val = 0
+*   to: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [String](builtin-String.md) val
+* [String](builtin-String) val
 
 ---
 
@@ -577,11 +577,11 @@ fun iso chop(
 ```
 #### Parameters
 
-*   split_point: [USize](builtin-USize.md) val
+*   split_point: [USize](builtin-USize) val
 
 #### Returns
 
-* ([String](builtin-String.md) iso^ , [String](builtin-String.md) iso^)
+* ([String](builtin-String) iso^ , [String](builtin-String) iso^)
 
 ---
 
@@ -605,11 +605,11 @@ fun iso unchop(
 ```
 #### Parameters
 
-*   b: [String](builtin-String.md) iso
+*   b: [String](builtin-String) iso
 
 #### Returns
 
-* (([String](builtin-String.md) iso^ , [String](builtin-String.md) iso^) | [String](builtin-String.md) iso^)
+* (([String](builtin-String) iso^ , [String](builtin-String) iso^) | [String](builtin-String) iso^)
 
 ---
 
@@ -632,7 +632,7 @@ fun box is_null_terminated()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -654,11 +654,11 @@ fun box utf32(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
+*   offset: [ISize](builtin-ISize) val
 
 #### Returns
 
-* ([U32](builtin-U32.md) val , [U8](builtin-U8.md) val) ?
+* ([U32](builtin-U32) val , [U8](builtin-U8) val) ?
 
 ---
 
@@ -676,11 +676,11 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -699,12 +699,12 @@ fun ref update(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
-*   value: [U8](builtin-U8.md) val
+*   i: [USize](builtin-USize) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -723,11 +723,11 @@ fun box at_offset(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
+*   offset: [ISize](builtin-ISize) val
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -747,12 +747,12 @@ fun ref update_offset(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
-*   value: [U8](builtin-U8.md) val
+*   offset: [ISize](builtin-ISize) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -771,7 +771,7 @@ fun box clone()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -791,12 +791,12 @@ fun box repeat_str(
 ```
 #### Parameters
 
-*   num: [USize](builtin-USize.md) val = 1
-*   sep: [String](builtin-String.md) val = ""
+*   num: [USize](builtin-USize) val = 1
+*   sep: [String](builtin-String) val = ""
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -814,11 +814,11 @@ fun box mul(
 ```
 #### Parameters
 
-*   num: [USize](builtin-USize.md) val
+*   num: [USize](builtin-USize) val
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -839,13 +839,13 @@ fun box find(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box
-*   offset: [ISize](builtin-ISize.md) val = 0
-*   nth: [USize](builtin-USize.md) val = 0
+*   s: [String](builtin-String) box
+*   offset: [ISize](builtin-ISize) val = 0
+*   nth: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val ?
+* [ISize](builtin-ISize) val ?
 
 ---
 
@@ -867,13 +867,13 @@ fun box rfind(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box
-*   offset: [ISize](builtin-ISize.md) val = call
-*   nth: [USize](builtin-USize.md) val = 0
+*   s: [String](builtin-String) box
+*   offset: [ISize](builtin-ISize) val = call
+*   nth: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val ?
+* [ISize](builtin-ISize) val ?
 
 ---
 
@@ -893,13 +893,13 @@ fun box contains(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box
-*   offset: [ISize](builtin-ISize.md) val = 0
-*   nth: [USize](builtin-USize.md) val = 0
+*   s: [String](builtin-String) box
+*   offset: [ISize](builtin-ISize) val = 0
+*   nth: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -918,12 +918,12 @@ fun box count(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box
-*   offset: [ISize](builtin-ISize.md) val = 0
+*   s: [String](builtin-String) box
+*   offset: [ISize](builtin-ISize) val = 0
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -942,12 +942,12 @@ fun box at(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box
-*   offset: [ISize](builtin-ISize.md) val = 0
+*   s: [String](builtin-String) box
+*   offset: [ISize](builtin-ISize) val = 0
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -966,12 +966,12 @@ fun ref delete(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
-*   len: [USize](builtin-USize.md) val = 1
+*   offset: [ISize](builtin-ISize) val
+*   len: [USize](builtin-USize) val = 1
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -995,12 +995,12 @@ fun box substring(
 ```
 #### Parameters
 
-*   from: [ISize](builtin-ISize.md) val
-*   to: [ISize](builtin-ISize.md) val = call
+*   from: [ISize](builtin-ISize) val
+*   to: [ISize](builtin-ISize) val = call
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1018,7 +1018,7 @@ fun box lower()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1036,7 +1036,7 @@ fun ref lower_in_place()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1055,7 +1055,7 @@ fun box upper()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1073,7 +1073,7 @@ fun ref upper_in_place()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1091,7 +1091,7 @@ fun box reverse()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1110,7 +1110,7 @@ fun ref reverse_in_place()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1128,11 +1128,11 @@ fun ref push(
 ```
 #### Parameters
 
-*   value: [U8](builtin-U8.md) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1150,7 +1150,7 @@ fun ref pop()
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -1168,11 +1168,11 @@ fun ref unshift(
 ```
 #### Parameters
 
-*   value: [U8](builtin-U8.md) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1190,7 +1190,7 @@ fun ref shift()
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -1210,13 +1210,13 @@ fun ref append(
 ```
 #### Parameters
 
-*   seq: [ReadSeq](builtin-ReadSeq.md)\[[U8](builtin-U8.md) val\] box
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   seq: [ReadSeq](builtin-ReadSeq)\[[U8](builtin-U8) val\] box
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1237,13 +1237,13 @@ fun ref concat(
 ```
 #### Parameters
 
-*   iter: [Iterator](builtin-Iterator.md)\[[U8](builtin-U8.md) val\] ref
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   iter: [Iterator](builtin-Iterator)\[[U8](builtin-U8) val\] ref
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1261,7 +1261,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1281,12 +1281,12 @@ fun box insert(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
-*   that: [String](builtin-String.md) val
+*   offset: [ISize](builtin-ISize) val
+*   that: [String](builtin-String) val
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1306,12 +1306,12 @@ fun ref insert_in_place(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
-*   that: [String](builtin-String.md) box
+*   offset: [ISize](builtin-ISize) val
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1330,12 +1330,12 @@ fun ref insert_byte(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val
-*   value: [U8](builtin-U8.md) val
+*   offset: [ISize](builtin-ISize) val
+*   value: [U8](builtin-U8) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1355,12 +1355,12 @@ fun box cut(
 ```
 #### Parameters
 
-*   from: [ISize](builtin-ISize.md) val
-*   to: [ISize](builtin-ISize.md) val = call
+*   from: [ISize](builtin-ISize) val
+*   to: [ISize](builtin-ISize) val = call
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1380,12 +1380,12 @@ fun ref cut_in_place(
 ```
 #### Parameters
 
-*   from: [ISize](builtin-ISize.md) val
-*   to: [ISize](builtin-ISize.md) val = call
+*   from: [ISize](builtin-ISize) val
+*   to: [ISize](builtin-ISize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1404,11 +1404,11 @@ fun ref remove(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box
+*   s: [String](builtin-String) box
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1429,13 +1429,13 @@ fun ref replace(
 ```
 #### Parameters
 
-*   from: [String](builtin-String.md) box
-*   to: [String](builtin-String.md) box
-*   n: [USize](builtin-USize.md) val = 0
+*   from: [String](builtin-String) box
+*   to: [String](builtin-String) box
+*   n: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1481,12 +1481,12 @@ fun box split_by(
 ```
 #### Parameters
 
-*   delim: [String](builtin-String.md) val
-*   n: [USize](builtin-USize.md) val = call
+*   delim: [String](builtin-String) val
+*   n: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [Array](builtin-Array.md)\[[String](builtin-String.md) val\] iso^
+* [Array](builtin-Array)\[[String](builtin-String) val\] iso^
 
 ---
 
@@ -1531,13 +1531,13 @@ fun box split(
 ```
 #### Parameters
 
-*   delim: [String](builtin-String.md) val = " 	
+*   delim: [String](builtin-String) val = " 	
 "
-*   n: [USize](builtin-USize.md) val = 0
+*   n: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Array](builtin-Array.md)\[[String](builtin-String.md) val\] iso^
+* [Array](builtin-Array)\[[String](builtin-String) val\] iso^
 
 ---
 
@@ -1556,12 +1556,12 @@ fun ref strip(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box = " 	
+*   s: [String](builtin-String) box = " 	
 "
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1581,12 +1581,12 @@ fun ref rstrip(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box = " 	
+*   s: [String](builtin-String) box = " 	
 "
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1606,12 +1606,12 @@ fun ref lstrip(
 ```
 #### Parameters
 
-*   s: [String](builtin-String.md) box = " 	
+*   s: [String](builtin-String) box = " 	
 "
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -1629,11 +1629,11 @@ fun box add(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1652,11 +1652,11 @@ fun box join(
 ```
 #### Parameters
 
-*   data: [Iterator](builtin-Iterator.md)\[[Stringable](builtin-Stringable.md) box\] ref
+*   data: [Iterator](builtin-Iterator)\[[Stringable](builtin-Stringable) box\] ref
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1674,11 +1674,11 @@ fun box compare(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 
@@ -1715,15 +1715,15 @@ fun box compare_sub(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
-*   n: [USize](builtin-USize.md) val
-*   offset: [ISize](builtin-ISize.md) val = 0
-*   that_offset: [ISize](builtin-ISize.md) val = 0
-*   ignore_case: [Bool](builtin-Bool.md) val = false
+*   that: [String](builtin-String) box
+*   n: [USize](builtin-USize) val
+*   offset: [ISize](builtin-ISize) val = 0
+*   that_offset: [ISize](builtin-ISize) val = 0
+*   ignore_case: [Bool](builtin-Bool) val = false
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 
@@ -1741,11 +1741,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1764,11 +1764,11 @@ fun box lt(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1787,11 +1787,11 @@ fun box le(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1806,11 +1806,11 @@ fun box offset_to_index(
 ```
 #### Parameters
 
-*   i: [ISize](builtin-ISize.md) val
+*   i: [ISize](builtin-ISize) val
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1825,7 +1825,7 @@ fun box bool()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val ?
+* [Bool](builtin-Bool) val ?
 
 ---
 
@@ -1840,11 +1840,11 @@ fun box i8(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -1859,11 +1859,11 @@ fun box i16(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [I16](builtin-I16.md) val ?
+* [I16](builtin-I16) val ?
 
 ---
 
@@ -1878,11 +1878,11 @@ fun box i32(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [I32](builtin-I32.md) val ?
+* [I32](builtin-I32) val ?
 
 ---
 
@@ -1897,11 +1897,11 @@ fun box i64(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [I64](builtin-I64.md) val ?
+* [I64](builtin-I64) val ?
 
 ---
 
@@ -1916,11 +1916,11 @@ fun box i128(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [I128](builtin-I128.md) val ?
+* [I128](builtin-I128) val ?
 
 ---
 
@@ -1935,11 +1935,11 @@ fun box ilong(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val ?
+* [ILong](builtin-ILong) val ?
 
 ---
 
@@ -1954,11 +1954,11 @@ fun box isize(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val ?
+* [ISize](builtin-ISize) val ?
 
 ---
 
@@ -1973,11 +1973,11 @@ fun box u8(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 
@@ -1992,11 +1992,11 @@ fun box u16(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [U16](builtin-U16.md) val ?
+* [U16](builtin-U16) val ?
 
 ---
 
@@ -2011,11 +2011,11 @@ fun box u32(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [U32](builtin-U32.md) val ?
+* [U32](builtin-U32) val ?
 
 ---
 
@@ -2030,11 +2030,11 @@ fun box u64(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [U64](builtin-U64.md) val ?
+* [U64](builtin-U64) val ?
 
 ---
 
@@ -2049,11 +2049,11 @@ fun box u128(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [U128](builtin-U128.md) val ?
+* [U128](builtin-U128) val ?
 
 ---
 
@@ -2068,11 +2068,11 @@ fun box ulong(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val ?
+* [ULong](builtin-ULong) val ?
 
 ---
 
@@ -2087,15 +2087,15 @@ fun box usize(
 ```
 #### Parameters
 
-*   base: [U8](builtin-U8.md) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* [USize](builtin-USize.md) val ?
+* [USize](builtin-USize) val ?
 
 ---
 
-### read_int\[A: (([I8](builtin-I8.md) val | [I16](builtin-I16.md) val | [I32](builtin-I32.md) val | [I64](builtin-I64.md) val | [I128](builtin-I128.md) val | [ILong](builtin-ILong.md) val | [ISize](builtin-ISize.md) val | [U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val) & [Integer](builtin-Integer.md)\[A\] val)\]
+### read_int\[A: (([I8](builtin-I8) val | [I16](builtin-I16) val | [I32](builtin-I32) val | [I64](builtin-I64) val | [I128](builtin-I128) val | [ILong](builtin-ILong) val | [ISize](builtin-ISize) val | [U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val) & [Integer](builtin-Integer)\[A\] val)\]
 <span class="source-link">[[Source]](src/builtin/string.md#L1475)</span>
 
 
@@ -2122,12 +2122,12 @@ fun box read_int[A: ((I8 val | I16 val | I32 val |
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val = 0
-*   base: [U8](builtin-U8.md) val = 0
+*   offset: [ISize](builtin-ISize) val = 0
+*   base: [U8](builtin-U8) val = 0
 
 #### Returns
 
-* (A , [USize](builtin-USize.md) val) ?
+* (A , [USize](builtin-USize) val) ?
 
 ---
 
@@ -2136,7 +2136,7 @@ fun box read_int[A: ((I8 val | I16 val | I32 val |
 
 
 Convert this string starting at the given offset
-to a 32-bit floating point number ([F32](builtin-F32.md)).
+to a 32-bit floating point number ([F32](builtin-F32)).
 
 This method errors if this string cannot be parsed to a float,
 if the result would over- or underflow,
@@ -2159,11 +2159,11 @@ fun box f32(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val = 0
+*   offset: [ISize](builtin-ISize) val = 0
 
 #### Returns
 
-* [F32](builtin-F32.md) val ?
+* [F32](builtin-F32) val ?
 
 ---
 
@@ -2172,7 +2172,7 @@ fun box f32(
 
 
 Convert this string starting at the given offset
-to a 64-bit floating point number ([F64](builtin-F64.md)).
+to a 64-bit floating point number ([F64](builtin-F64)).
 
 This method errors if this string cannot be parsed to a float,
 if the result would over- or underflow,
@@ -2195,11 +2195,11 @@ fun box f64(
 ```
 #### Parameters
 
-*   offset: [ISize](builtin-ISize.md) val = 0
+*   offset: [ISize](builtin-ISize) val = 0
 
 #### Returns
 
-* [F64](builtin-F64.md) val ?
+* [F64](builtin-F64) val ?
 
 ---
 
@@ -2214,7 +2214,7 @@ fun box hash()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -2229,7 +2229,7 @@ fun box hash64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -2244,7 +2244,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -2262,7 +2262,7 @@ fun box values()
 
 #### Returns
 
-* [StringBytes](builtin-StringBytes.md) ref^
+* [StringBytes](builtin-StringBytes) ref^
 
 ---
 
@@ -2280,7 +2280,7 @@ fun box runes()
 
 #### Returns
 
-* [StringRunes](builtin-StringRunes.md) ref^
+* [StringRunes](builtin-StringRunes) ref^
 
 ---
 
@@ -2295,11 +2295,11 @@ fun box ge(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -2314,11 +2314,11 @@ fun box gt(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -2333,11 +2333,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [String](builtin-String.md) box
+*   that: [String](builtin-String) box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

@@ -35,12 +35,12 @@ fun ref apply(
 ```
 #### Parameters
 
-*   timer: [Timer](time-Timer.md) ref
-*   count: [U64](builtin-U64.md) val
+*   timer: [Timer](time-Timer) ref
+*   count: [U64](builtin-U64) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -59,11 +59,11 @@ fun ref cancel(
 ```
 #### Parameters
 
-*   timer: [Timer](time-Timer.md) ref
+*   timer: [Timer](time-Timer) ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 

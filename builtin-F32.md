@@ -7,7 +7,7 @@ primitive val F32 is
 
 #### Implements
 
-* [FloatingPoint](builtin-FloatingPoint.md)\[[F32](builtin-F32.md) val\] val
+* [FloatingPoint](builtin-FloatingPoint)\[[F32](builtin-F32) val\] val
 
 ---
 
@@ -24,11 +24,11 @@ new val create(
 ```
 #### Parameters
 
-*   value: [F32](builtin-F32.md) val = 0
+*   value: [F32](builtin-F32) val = 0
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -43,7 +43,7 @@ new val pi()
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -58,7 +58,7 @@ new val e()
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -73,15 +73,15 @@ new val from_bits(
 ```
 #### Parameters
 
-*   i: [U32](builtin-U32.md) val
+*   i: [U32](builtin-U32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
-### from\[B: (([I8](builtin-I8.md) val | [I16](builtin-I16.md) val | [I32](builtin-I32.md) val | [I64](builtin-I64.md) val | [I128](builtin-I128.md) val | [ILong](builtin-ILong.md) val | [ISize](builtin-ISize.md) val | [U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val | [F32](builtin-F32.md) val | [F64](builtin-F64.md) val) & [Real](builtin-Real.md)\[B\] val)\]
+### from\[B: (([I8](builtin-I8) val | [I16](builtin-I16) val | [I32](builtin-I32) val | [I64](builtin-I64) val | [I128](builtin-I128) val | [ILong](builtin-ILong) val | [ISize](builtin-ISize) val | [U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val | [F32](builtin-F32) val | [F64](builtin-F64) val) & [Real](builtin-Real)\[B\] val)\]
 <span class="source-link">[[Source]](src/builtin/float.md#L73)</span>
 
 
@@ -101,7 +101,7 @@ new val from[B: ((I8 val | I16 val | I32 val |
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -119,7 +119,7 @@ new val min_value()
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -137,7 +137,7 @@ new val max_value()
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -156,7 +156,7 @@ new val min_normalised()
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -174,7 +174,7 @@ new val epsilon()
 
 #### Returns
 
-* [F32](builtin-F32.md) val^
+* [F32](builtin-F32) val^
 
 ---
 
@@ -191,7 +191,7 @@ fun box bits()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -209,7 +209,7 @@ fun tag radix()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -227,7 +227,7 @@ fun tag precision2()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -245,7 +245,7 @@ fun tag precision10()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -264,7 +264,7 @@ fun tag min_exp2()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -283,7 +283,7 @@ fun tag min_exp10()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -301,7 +301,7 @@ fun tag max_exp2()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -319,7 +319,7 @@ fun tag max_exp10()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -334,7 +334,7 @@ fun box abs()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -349,7 +349,7 @@ fun box ceil()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -364,7 +364,7 @@ fun box floor()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -379,7 +379,7 @@ fun box round()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -394,7 +394,7 @@ fun box trunc()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -409,11 +409,11 @@ fun box min(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -428,11 +428,11 @@ fun box max(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -447,11 +447,11 @@ fun box fld(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -466,11 +466,11 @@ fun box fld_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -485,11 +485,11 @@ fun box mod(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -504,11 +504,11 @@ fun box mod_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -526,7 +526,7 @@ fun box finite()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -544,7 +544,7 @@ fun box infinite()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -562,7 +562,7 @@ fun box nan()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -578,12 +578,12 @@ fun box ldexp(
 ```
 #### Parameters
 
-*   x: [F32](builtin-F32.md) val
-*   exponent: [I32](builtin-I32.md) val
+*   x: [F32](builtin-F32) val
+*   exponent: [I32](builtin-I32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -598,7 +598,7 @@ fun box frexp()
 
 #### Returns
 
-* ([F32](builtin-F32.md) val , [U32](builtin-U32.md) val)
+* ([F32](builtin-F32) val , [U32](builtin-U32) val)
 
 ---
 
@@ -613,7 +613,7 @@ fun box log()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -628,7 +628,7 @@ fun box log2()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -643,7 +643,7 @@ fun box log10()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -658,7 +658,7 @@ fun box logb()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -673,11 +673,11 @@ fun box pow(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -692,11 +692,11 @@ fun box powi(
 ```
 #### Parameters
 
-*   y: [I32](builtin-I32.md) val
+*   y: [I32](builtin-I32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -711,7 +711,7 @@ fun box sqrt()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -730,7 +730,7 @@ fun box sqrt_unsafe()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -745,7 +745,7 @@ fun box cbrt()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -760,7 +760,7 @@ fun box exp()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -775,7 +775,7 @@ fun box exp2()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -790,7 +790,7 @@ fun box cos()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -805,7 +805,7 @@ fun box sin()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -820,7 +820,7 @@ fun box tan()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -835,7 +835,7 @@ fun box cosh()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -850,7 +850,7 @@ fun box sinh()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -865,7 +865,7 @@ fun box tanh()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -880,7 +880,7 @@ fun box acos()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -895,7 +895,7 @@ fun box asin()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -910,7 +910,7 @@ fun box atan()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -925,11 +925,11 @@ fun box atan2(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -944,7 +944,7 @@ fun box acosh()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -959,7 +959,7 @@ fun box asinh()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -974,7 +974,7 @@ fun box atanh()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -989,11 +989,11 @@ fun box copysign(
 ```
 #### Parameters
 
-*   sign: [F32](builtin-F32.md) val
+*   sign: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1008,7 +1008,7 @@ fun box hash()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1023,7 +1023,7 @@ fun box hash64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1038,7 +1038,7 @@ fun box i128()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -1053,7 +1053,7 @@ fun box u128()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -1072,7 +1072,7 @@ fun box i128_unsafe()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -1091,7 +1091,7 @@ fun box u128_unsafe()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -1106,11 +1106,11 @@ fun box add_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1125,11 +1125,11 @@ fun box sub_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1144,11 +1144,11 @@ fun box mul_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1163,11 +1163,11 @@ fun box div_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1182,11 +1182,11 @@ fun box divrem_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* ([F32](builtin-F32.md) val , [F32](builtin-F32.md) val)
+* ([F32](builtin-F32) val , [F32](builtin-F32) val)
 
 ---
 
@@ -1201,11 +1201,11 @@ fun box rem_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1220,7 +1220,7 @@ fun box neg_unsafe()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1235,11 +1235,11 @@ fun box eq_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1254,11 +1254,11 @@ fun box ne_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1273,11 +1273,11 @@ fun box lt_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1292,11 +1292,11 @@ fun box le_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1311,11 +1311,11 @@ fun box ge_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1330,11 +1330,11 @@ fun box gt_unsafe(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1349,7 +1349,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -1364,11 +1364,11 @@ fun box add(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1383,11 +1383,11 @@ fun box sub(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1402,11 +1402,11 @@ fun box mul(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1421,11 +1421,11 @@ fun box div(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1440,11 +1440,11 @@ fun box divrem(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* ([F32](builtin-F32.md) val , [F32](builtin-F32.md) val)
+* ([F32](builtin-F32) val , [F32](builtin-F32) val)
 
 ---
 
@@ -1459,11 +1459,11 @@ fun box rem(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1478,7 +1478,7 @@ fun box neg()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1493,11 +1493,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1512,11 +1512,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1531,11 +1531,11 @@ fun box lt(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1550,11 +1550,11 @@ fun box le(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1569,11 +1569,11 @@ fun box ge(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1588,11 +1588,11 @@ fun box gt(
 ```
 #### Parameters
 
-*   y: [F32](builtin-F32.md) val
+*   y: [F32](builtin-F32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1607,7 +1607,7 @@ fun box i8()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1622,7 +1622,7 @@ fun box i16()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -1637,7 +1637,7 @@ fun box i32()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -1652,7 +1652,7 @@ fun box i64()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -1667,7 +1667,7 @@ fun box ilong()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -1682,7 +1682,7 @@ fun box isize()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
@@ -1697,7 +1697,7 @@ fun box u8()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -1712,7 +1712,7 @@ fun box u16()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -1727,7 +1727,7 @@ fun box u32()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -1742,7 +1742,7 @@ fun box u64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1757,7 +1757,7 @@ fun box ulong()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -1772,7 +1772,7 @@ fun box usize()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1787,7 +1787,7 @@ fun box f32()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1802,7 +1802,7 @@ fun box f64()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -1817,7 +1817,7 @@ fun box i8_unsafe()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1832,7 +1832,7 @@ fun box i16_unsafe()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -1847,7 +1847,7 @@ fun box i32_unsafe()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -1862,7 +1862,7 @@ fun box i64_unsafe()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -1877,7 +1877,7 @@ fun box ilong_unsafe()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -1892,7 +1892,7 @@ fun box isize_unsafe()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
@@ -1907,7 +1907,7 @@ fun box u8_unsafe()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -1922,7 +1922,7 @@ fun box u16_unsafe()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -1937,7 +1937,7 @@ fun box u32_unsafe()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -1952,7 +1952,7 @@ fun box u64_unsafe()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1967,7 +1967,7 @@ fun box ulong_unsafe()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -1982,7 +1982,7 @@ fun box usize_unsafe()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1997,7 +1997,7 @@ fun box f32_unsafe()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -2012,7 +2012,7 @@ fun box f64_unsafe()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -2027,11 +2027,11 @@ fun box compare(
 ```
 #### Parameters
 
-*   that: [F32](builtin-F32.md) val
+*   that: [F32](builtin-F32) val
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 

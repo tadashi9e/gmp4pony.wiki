@@ -7,7 +7,7 @@ class ref StringRunes is
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[[U32](builtin-U32.md) val\] ref
+* [Iterator](builtin-Iterator)\[[U32](builtin-U32) val\] ref
 
 ---
 
@@ -24,11 +24,11 @@ new ref create(
 ```
 #### Parameters
 
-*   string: [String](builtin-String.md) box
+*   string: [String](builtin-String) box
 
 #### Returns
 
-* [StringRunes](builtin-StringRunes.md) ref^
+* [StringRunes](builtin-StringRunes) ref^
 
 ---
 
@@ -45,7 +45,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -60,7 +60,7 @@ fun ref next()
 
 #### Returns
 
-* [U32](builtin-U32.md) val ?
+* [U32](builtin-U32) val ?
 
 ---
 

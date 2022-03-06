@@ -31,23 +31,23 @@ new val create(
 ```
 #### Parameters
 
-*   root': [AmbientAuth](builtin-AmbientAuth.md) val
-*   input': [InputStream](builtin-InputStream.md) tag
-*   out': [OutStream](builtin-OutStream.md) tag
-*   err': [OutStream](builtin-OutStream.md) tag
-*   args': [Array](builtin-Array.md)\[[String](builtin-String.md) val\] val
-*   vars': [Array](builtin-Array.md)\[[String](builtin-String.md) val\] val
+*   root': [AmbientAuth](builtin-AmbientAuth) val
+*   input': [InputStream](builtin-InputStream) tag
+*   out': [OutStream](builtin-OutStream) tag
+*   err': [OutStream](builtin-OutStream) tag
+*   args': [Array](builtin-Array)\[[String](builtin-String) val\] val
+*   vars': [Array](builtin-Array)\[[String](builtin-String) val\] val
 *   exitcode': {(I32)} val
 
 #### Returns
 
-* [Env](builtin-Env.md) val^
+* [Env](builtin-Env) val^
 
 ---
 
 ## Public fields
 
-### let root: [AmbientAuth](builtin-AmbientAuth.md) val
+### let root: [AmbientAuth](builtin-AmbientAuth) val
 <span class="source-link">[[Source]](src/builtin/env.md#L9)</span>
 
 The root capability.
@@ -57,7 +57,7 @@ The root capability.
 
 ---
 
-### let input: [InputStream](builtin-InputStream.md) tag
+### let input: [InputStream](builtin-InputStream) tag
 <span class="source-link">[[Source]](src/builtin/env.md#L14)</span>
 
 Stdin represented as an actor.
@@ -67,7 +67,7 @@ Stdin represented as an actor.
 
 ---
 
-### let out: [OutStream](builtin-OutStream.md) tag
+### let out: [OutStream](builtin-OutStream) tag
 <span class="source-link">[[Source]](src/builtin/env.md#L19)</span>
 
 Stdout
@@ -76,7 +76,7 @@ Stdout
 
 ---
 
-### let err: [OutStream](builtin-OutStream.md) tag
+### let err: [OutStream](builtin-OutStream) tag
 <span class="source-link">[[Source]](src/builtin/env.md#L22)</span>
 
 Stderr
@@ -85,7 +85,7 @@ Stderr
 
 ---
 
-### let args: [Array](builtin-Array.md)\[[String](builtin-String.md) val\] val
+### let args: [Array](builtin-Array)\[[String](builtin-String) val\] val
 <span class="source-link">[[Source]](src/builtin/env.md#L25)</span>
 
 The command line used to start the program.
@@ -94,7 +94,7 @@ The command line used to start the program.
 
 ---
 
-### let vars: [Array](builtin-Array.md)\[[String](builtin-String.md) val\] val
+### let vars: [Array](builtin-Array)\[[String](builtin-String) val\] val
 <span class="source-link">[[Source]](src/builtin/env.md#L28)</span>
 
 The program's environment variables.

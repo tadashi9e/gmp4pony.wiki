@@ -54,13 +54,13 @@ new iso create(
 ```
 #### Parameters
 
-*   notify: [TimerNotify](time-TimerNotify.md) iso
-*   expiration: [U64](builtin-U64.md) val
-*   interval: [U64](builtin-U64.md) val = 0
+*   notify: [TimerNotify](time-TimerNotify) iso
+*   expiration: [U64](builtin-U64) val
+*   interval: [U64](builtin-U64) val = 0
 
 #### Returns
 
-* [Timer](time-Timer.md) iso^
+* [Timer](time-Timer) iso^
 
 ---
 
@@ -81,13 +81,13 @@ new ref abs(
 ```
 #### Parameters
 
-*   notify: [TimerNotify](time-TimerNotify.md) ref
-*   expiration: ([I64](builtin-I64.md) val , [I64](builtin-I64.md) val)
-*   interval: [U64](builtin-U64.md) val = 0
+*   notify: [TimerNotify](time-TimerNotify) ref
+*   expiration: ([I64](builtin-I64) val , [I64](builtin-I64) val)
+*   interval: [U64](builtin-U64) val = 0
 
 #### Returns
 
-* [Timer](time-Timer.md) ref^
+* [Timer](time-Timer) ref^
 
 ---
 

@@ -26,7 +26,7 @@ new ref create()
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[A\] ref^
+* [Pointer](builtin-Pointer)\[A\] ref^
 
 ---
 
@@ -46,11 +46,11 @@ fun tag offset(
 ```
 #### Parameters
 
-*   n: [USize](builtin-USize.md) val
+*   n: [USize](builtin-USize) val
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[A\] tag
+* [Pointer](builtin-Pointer)\[A\] tag
 
 ---
 
@@ -68,7 +68,7 @@ fun tag usize()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -86,7 +86,7 @@ fun tag is_null()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -104,11 +104,11 @@ fun tag eq(
 ```
 #### Parameters
 
-*   that: [Pointer](builtin-Pointer.md)\[A\] tag
+*   that: [Pointer](builtin-Pointer)\[A\] tag
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -126,11 +126,11 @@ fun tag lt(
 ```
 #### Parameters
 
-*   that: [Pointer](builtin-Pointer.md)\[A\] tag
+*   that: [Pointer](builtin-Pointer)\[A\] tag
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -145,11 +145,11 @@ fun tag ne(
 ```
 #### Parameters
 
-*   that: [Pointer](builtin-Pointer.md)\[A\] tag
+*   that: [Pointer](builtin-Pointer)\[A\] tag
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -164,11 +164,11 @@ fun tag le(
 ```
 #### Parameters
 
-*   that: [Pointer](builtin-Pointer.md)\[A\] tag
+*   that: [Pointer](builtin-Pointer)\[A\] tag
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -183,11 +183,11 @@ fun tag ge(
 ```
 #### Parameters
 
-*   that: [Pointer](builtin-Pointer.md)\[A\] tag
+*   that: [Pointer](builtin-Pointer)\[A\] tag
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -202,11 +202,11 @@ fun tag gt(
 ```
 #### Parameters
 
-*   that: [Pointer](builtin-Pointer.md)\[A\] tag
+*   that: [Pointer](builtin-Pointer)\[A\] tag
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -224,7 +224,7 @@ fun tag hash()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -242,7 +242,7 @@ fun tag hash64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 

@@ -34,7 +34,7 @@ new ref create(
 
 #### Returns
 
-* [NullablePointer](builtin-NullablePointer.md)\[A\] ref^
+* [NullablePointer](builtin-NullablePointer)\[A\] ref^
 
 ---
 
@@ -52,7 +52,7 @@ new ref none()
 
 #### Returns
 
-* [NullablePointer](builtin-NullablePointer.md)\[A\] ref^
+* [NullablePointer](builtin-NullablePointer)\[A\] ref^
 
 ---
 
@@ -92,7 +92,7 @@ fun box is_none()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

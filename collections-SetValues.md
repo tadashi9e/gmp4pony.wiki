@@ -1,4 +1,4 @@
-# SetValues\[A: A, H: [HashFunction](collections-HashFunction.md)\[A!\] val, S: [HashSet](collections-HashSet.md)\[A, H\] #read\]
+# SetValues\[A: A, H: [HashFunction](collections-HashFunction)\[A!\] val, S: [HashSet](collections-HashSet)\[A, H\] #read\]
 <span class="source-link">[[Source]](src/collections/set.md#L286)</span>
 
 An iterator over the values in a set.
@@ -11,7 +11,7 @@ class ref SetValues[A: A, H: HashFunction[A!] val, S: HashSet[A, H] #read] is
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[S->A\] ref
+* [Iterator](builtin-Iterator)\[S->A\] ref
 
 ---
 
@@ -35,7 +35,7 @@ new ref create(
 
 #### Returns
 
-* [SetValues](collections-SetValues.md)\[A, H, S\] ref^
+* [SetValues](collections-SetValues)\[A, H, S\] ref^
 
 ---
 
@@ -56,7 +56,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

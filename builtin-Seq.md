@@ -24,11 +24,11 @@ new ref create(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val = 0
+*   len: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [Seq](builtin-Seq.md)\[A\] ref^
+* [Seq](builtin-Seq)\[A\] ref^
 
 ---
 
@@ -48,11 +48,11 @@ fun ref reserve(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -70,7 +70,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -89,7 +89,7 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -113,7 +113,7 @@ fun ref update(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 *   value: A
 
 #### Returns
@@ -136,7 +136,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -158,7 +158,7 @@ fun ref push(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -198,7 +198,7 @@ fun ref unshift(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -237,13 +237,13 @@ fun ref append(
 ```
 #### Parameters
 
-*   seq: ([ReadSeq](builtin-ReadSeq.md)\[A\] box & [ReadElement](builtin-ReadElement.md)\[A^\] box)
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   seq: ([ReadSeq](builtin-ReadSeq)\[A\] box & [ReadElement](builtin-ReadElement)\[A^\] box)
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -264,13 +264,13 @@ fun ref concat(
 ```
 #### Parameters
 
-*   iter: [Iterator](builtin-Iterator.md)\[A^\] ref
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   iter: [Iterator](builtin-Iterator)\[A^\] ref
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -289,11 +289,11 @@ fun ref truncate(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -311,7 +311,7 @@ fun box values()
 
 #### Returns
 
-* [Iterator](builtin-Iterator.md)\[this->A\] ref^
+* [Iterator](builtin-Iterator)\[this->A\] ref^
 
 ---
 

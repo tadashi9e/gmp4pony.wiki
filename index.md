@@ -1,8 +1,8 @@
 Packages
 
-* [gmp](gmp--index.md)
-* [builtin](builtin--index.md)
-* [collections](collections--index.md)
-* [ponytest](ponytest--index.md)
-* [random](random--index.md)
-* [time](time--index.md)
+* [gmp](gmp--index)
+* [builtin](builtin--index)
+* [collections](collections--index)
+* [ponytest](ponytest--index)
+* [random](random--index)
+* [time](time--index)

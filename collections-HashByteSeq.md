@@ -12,8 +12,8 @@ primitive val HashByteSeq is
 
 #### Implements
 
-* [HashFunction](collections-HashFunction.md)\[([String](builtin-String.md) box | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)\] val
-* [HashFunction64](collections-HashFunction64.md)\[([String](builtin-String.md) box | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)\] val
+* [HashFunction](collections-HashFunction)\[([String](builtin-String) box | [Array](builtin-Array)\[[U8](builtin-U8) val\] box)\] val
+* [HashFunction64](collections-HashFunction64)\[([String](builtin-String) box | [Array](builtin-Array)\[[U8](builtin-U8) val\] box)\] val
 
 ---
 
@@ -30,7 +30,7 @@ new val create()
 
 #### Returns
 
-* [HashByteSeq](collections-HashByteSeq.md) val^
+* [HashByteSeq](collections-HashByteSeq) val^
 
 ---
 
@@ -47,11 +47,11 @@ fun box hash(
 ```
 #### Parameters
 
-*   x: ([String](builtin-String.md) box | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)
+*   x: ([String](builtin-String) box | [Array](builtin-Array)\[[U8](builtin-U8) val\] box)
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -66,11 +66,11 @@ fun box hash64(
 ```
 #### Parameters
 
-*   x: ([String](builtin-String.md) box | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)
+*   x: ([String](builtin-String) box | [Array](builtin-Array)\[[U8](builtin-U8) val\] box)
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -86,12 +86,12 @@ fun box eq(
 ```
 #### Parameters
 
-*   x: ([String](builtin-String.md) box | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)
-*   y: ([String](builtin-String.md) box | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] box)
+*   x: ([String](builtin-String) box | [Array](builtin-Array)\[[U8](builtin-U8) val\] box)
+*   y: ([String](builtin-String) box | [Array](builtin-Array)\[[U8](builtin-U8) val\] box)
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -106,11 +106,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [HashByteSeq](collections-HashByteSeq.md) val
+*   that: [HashByteSeq](collections-HashByteSeq) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

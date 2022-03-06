@@ -22,7 +22,7 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 

@@ -22,7 +22,7 @@ new val create()
 
 #### Returns
 
-* [Nanos](time-Nanos.md) val^
+* [Nanos](time-Nanos) val^
 
 ---
 
@@ -39,11 +39,11 @@ fun box from_seconds(
 ```
 #### Parameters
 
-*   t: [U64](builtin-U64.md) val
+*   t: [U64](builtin-U64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -58,11 +58,11 @@ fun box from_millis(
 ```
 #### Parameters
 
-*   t: [U64](builtin-U64.md) val
+*   t: [U64](builtin-U64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -77,11 +77,11 @@ fun box from_micros(
 ```
 #### Parameters
 
-*   t: [U64](builtin-U64.md) val
+*   t: [U64](builtin-U64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -96,11 +96,11 @@ fun box from_seconds_f(
 ```
 #### Parameters
 
-*   t: [F64](builtin-F64.md) val
+*   t: [F64](builtin-F64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -115,11 +115,11 @@ fun box from_millis_f(
 ```
 #### Parameters
 
-*   t: [F64](builtin-F64.md) val
+*   t: [F64](builtin-F64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -134,11 +134,11 @@ fun box from_micros_f(
 ```
 #### Parameters
 
-*   t: [F64](builtin-F64.md) val
+*   t: [F64](builtin-F64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -153,11 +153,11 @@ fun box from_wall_clock(
 ```
 #### Parameters
 
-*   wall: ([I64](builtin-I64.md) val , [I64](builtin-I64.md) val)
+*   wall: ([I64](builtin-I64) val , [I64](builtin-I64) val)
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -172,11 +172,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [Nanos](time-Nanos.md) val
+*   that: [Nanos](time-Nanos) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -191,11 +191,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [Nanos](time-Nanos.md) val
+*   that: [Nanos](time-Nanos) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

@@ -24,7 +24,7 @@ new val create()
 
 #### Returns
 
-* [HashFunction](collections-HashFunction.md)\[A\] val^
+* [HashFunction](collections-HashFunction)\[A\] val^
 
 ---
 
@@ -49,7 +49,7 @@ fun box hash(
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -75,7 +75,7 @@ fun box eq(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

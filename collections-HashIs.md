@@ -8,8 +8,8 @@ primitive val HashIs[A: A] is
 
 #### Implements
 
-* [HashFunction](collections-HashFunction.md)\[A\] val
-* [HashFunction64](collections-HashFunction64.md)\[A\] val
+* [HashFunction](collections-HashFunction)\[A\] val
+* [HashFunction64](collections-HashFunction64)\[A\] val
 
 ---
 
@@ -26,7 +26,7 @@ new val create()
 
 #### Returns
 
-* [HashIs](collections-HashIs.md)\[A\] val^
+* [HashIs](collections-HashIs)\[A\] val^
 
 ---
 
@@ -50,7 +50,7 @@ fun box hash(
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -72,7 +72,7 @@ fun box hash64(
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -96,7 +96,7 @@ fun box eq(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -111,11 +111,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [HashIs](collections-HashIs.md)\[A\] val
+*   that: [HashIs](collections-HashIs)\[A\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

@@ -48,13 +48,13 @@ new iso create()
 
 #### Returns
 
-* [RuntimeOptions](builtin-RuntimeOptions.md) iso^
+* [RuntimeOptions](builtin-RuntimeOptions) iso^
 
 ---
 
 ## Public fields
 
-### var ponymaxthreads: [U32](builtin-U32.md) val
+### var ponymaxthreads: [U32](builtin-U32) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L37)</span>
 
 Use N scheduler threads. Defaults to the number of cores (not hyperthreads)
@@ -66,7 +66,7 @@ This can't be larger than the number of cores available.
 
 ---
 
-### var ponyminthreads: [U32](builtin-U32.md) val
+### var ponyminthreads: [U32](builtin-U32) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L44)</span>
 
 Minimum number of active scheduler threads allowed.
@@ -80,7 +80,7 @@ cores available.
 
 ---
 
-### var ponynoscale: [Bool](builtin-Bool.md) val
+### var ponynoscale: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L53)</span>
 
 Don't scale down the scheduler threads.
@@ -92,7 +92,7 @@ Can't be used with --ponyminthreads.
 
 ---
 
-### var ponysuspendthreshold: [U32](builtin-U32.md) val
+### var ponysuspendthreshold: [U32](builtin-U32) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L60)</span>
 
 Amount of idle time before a scheduler thread suspends itself to minimize
@@ -104,7 +104,7 @@ Defaults to 1 ms.
 
 ---
 
-### var ponycdinterval: [U32](builtin-U32.md) val
+### var ponycdinterval: [U32](builtin-U32) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L67)</span>
 
 Run cycle detection every N ms (max 1000 ms, min 10 ms).
@@ -115,7 +115,7 @@ Defaults to 100 ms.
 
 ---
 
-### var ponygcinitial: [USize](builtin-USize.md) val
+### var ponygcinitial: [USize](builtin-USize) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L73)</span>
 
 Defer garbage collection until an actor is using at least 2^N bytes.
@@ -126,7 +126,7 @@ Defaults to 2^14.
 
 ---
 
-### var ponygcfactor: [F64](builtin-F64.md) val
+### var ponygcfactor: [F64](builtin-F64) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L79)</span>
 
 After GC, an actor will next be GC'd at a heap memory usage N times its
@@ -137,7 +137,7 @@ current value. This is a floating point value. Defaults to 2.0.
 
 ---
 
-### var ponynoyield: [Bool](builtin-Bool.md) val
+### var ponynoyield: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L85)</span>
 
 Do not yield the CPU when no work is available.
@@ -147,7 +147,7 @@ Do not yield the CPU when no work is available.
 
 ---
 
-### var ponynoblock: [Bool](builtin-Bool.md) val
+### var ponynoblock: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L90)</span>
 
 Do not send block messages to the cycle detector.
@@ -157,7 +157,7 @@ Do not send block messages to the cycle detector.
 
 ---
 
-### var ponypin: [Bool](builtin-Bool.md) val
+### var ponypin: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L95)</span>
 
 Pin scheduler threads to CPU cores. The ASIO thread can also be pinned if
@@ -168,7 +168,7 @@ Pin scheduler threads to CPU cores. The ASIO thread can also be pinned if
 
 ---
 
-### var ponypinasio: [Bool](builtin-Bool.md) val
+### var ponypinasio: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L101)</span>
 
 Pin the ASIO thread to a CPU the way scheduler threads are pinned to CPUs.
@@ -179,7 +179,7 @@ Requires `--ponypin` to be set to have any effect.
 
 ---
 
-### var ponyversion: [Bool](builtin-Bool.md) val
+### var ponyversion: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L107)</span>
 
 Print the version of the compiler and exit.
@@ -189,7 +189,7 @@ Print the version of the compiler and exit.
 
 ---
 
-### var ponyhelp: [Bool](builtin-Bool.md) val
+### var ponyhelp: [Bool](builtin-Bool) val
 <span class="source-link">[[Source]](src/builtin/runtime_options.md#L112)</span>
 
 Print the runtime usage options and exit.

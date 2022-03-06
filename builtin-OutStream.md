@@ -23,7 +23,7 @@ be print(
 ```
 #### Parameters
 
-*   data: ([String](builtin-String.md) val | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] val)
+*   data: ([String](builtin-String) val | [Array](builtin-Array)\[[U8](builtin-U8) val\] val)
 
 ---
 
@@ -40,7 +40,7 @@ be write(
 ```
 #### Parameters
 
-*   data: ([String](builtin-String.md) val | [Array](builtin-Array.md)\[[U8](builtin-U8.md) val\] val)
+*   data: ([String](builtin-String) val | [Array](builtin-Array)\[[U8](builtin-U8) val\] val)
 
 ---
 
@@ -57,7 +57,7 @@ be printv(
 ```
 #### Parameters
 
-*   data: [ByteSeqIter](builtin-ByteSeqIter.md) val
+*   data: [ByteSeqIter](builtin-ByteSeqIter) val
 
 ---
 
@@ -74,7 +74,7 @@ be writev(
 ```
 #### Parameters
 
-*   data: [ByteSeqIter](builtin-ByteSeqIter.md) val
+*   data: [ByteSeqIter](builtin-ByteSeqIter) val
 
 ---
 

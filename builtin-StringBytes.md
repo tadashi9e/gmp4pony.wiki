@@ -7,7 +7,7 @@ class ref StringBytes is
 
 #### Implements
 
-* [Iterator](builtin-Iterator.md)\[[U8](builtin-U8.md) val\] ref
+* [Iterator](builtin-Iterator)\[[U8](builtin-U8) val\] ref
 
 ---
 
@@ -24,11 +24,11 @@ new ref create(
 ```
 #### Parameters
 
-*   string: [String](builtin-String.md) box
+*   string: [String](builtin-String) box
 
 #### Returns
 
-* [StringBytes](builtin-StringBytes.md) ref^
+* [StringBytes](builtin-StringBytes) ref^
 
 ---
 
@@ -45,7 +45,7 @@ fun box has_next()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -60,7 +60,7 @@ fun ref next()
 
 #### Returns
 
-* [U8](builtin-U8.md) val ?
+* [U8](builtin-U8) val ?
 
 ---
 

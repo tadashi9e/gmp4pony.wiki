@@ -1,4 +1,4 @@
-# MinHeapPriority\[A: [Comparable](builtin-Comparable.md)\[A\] #read\]
+# MinHeapPriority\[A: [Comparable](builtin-Comparable)\[A\] #read\]
 <span class="source-link">[[Source]](src/collections/heap.md#L139)</span>
 ```pony
 primitive val MinHeapPriority[A: Comparable[A] #read] is
@@ -24,7 +24,7 @@ new val create()
 
 #### Returns
 
-* [MinHeapPriority](collections-MinHeapPriority.md)\[A\] val^
+* [MinHeapPriority](collections-MinHeapPriority)\[A\] val^
 
 ---
 
@@ -47,7 +47,7 @@ fun box apply(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -62,11 +62,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [MinHeapPriority](collections-MinHeapPriority.md)\[A\] val
+*   that: [MinHeapPriority](collections-MinHeapPriority)\[A\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -81,11 +81,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [MinHeapPriority](collections-MinHeapPriority.md)\[A\] val
+*   that: [MinHeapPriority](collections-MinHeapPriority)\[A\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

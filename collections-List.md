@@ -125,7 +125,7 @@ class ref List[A: A] is
 
 #### Implements
 
-* [Seq](builtin-Seq.md)\[A\] ref
+* [Seq](builtin-Seq)\[A\] ref
 
 ---
 
@@ -150,11 +150,11 @@ new ref create(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val = 0
+*   len: [USize](builtin-USize) val = 0
 
 #### Returns
 
-* [List](collections-List.md)\[A\] ref^
+* [List](collections-List)\[A\] ref^
 
 ---
 
@@ -180,7 +180,7 @@ new ref unit(
 
 #### Returns
 
-* [List](collections-List.md)\[A\] ref^
+* [List](collections-List)\[A\] ref^
 
 ---
 
@@ -202,11 +202,11 @@ new ref from(
 ```
 #### Parameters
 
-*   seq: [Array](builtin-Array.md)\[A^\] ref
+*   seq: [Array](builtin-Array)\[A^\] ref
 
 #### Returns
 
-* [List](collections-List.md)\[A\] ref^
+* [List](collections-List)\[A\] ref^
 
 ---
 
@@ -228,11 +228,11 @@ fun ref reserve(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -255,7 +255,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -278,7 +278,7 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val = 0
+*   i: [USize](builtin-USize) val = 0
 
 #### Returns
 
@@ -307,7 +307,7 @@ fun ref update(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 *   value: A
 
 #### Returns
@@ -335,11 +335,11 @@ fun box index(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
-* this->[ListNode](collections-ListNode.md)\[A\] ref ?
+* this->[ListNode](collections-ListNode)\[A\] ref ?
 
 ---
 
@@ -363,11 +363,11 @@ fun ref remove(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
-* [ListNode](collections-ListNode.md)\[A\] ref ?
+* [ListNode](collections-ListNode)\[A\] ref ?
 
 ---
 
@@ -385,7 +385,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -408,7 +408,7 @@ fun box head()
 
 #### Returns
 
-* this->[ListNode](collections-ListNode.md)\[A\] ref ?
+* this->[ListNode](collections-ListNode)\[A\] ref ?
 
 ---
 
@@ -431,7 +431,7 @@ fun box tail()
 
 #### Returns
 
-* this->[ListNode](collections-ListNode.md)\[A\] ref ?
+* this->[ListNode](collections-ListNode)\[A\] ref ?
 
 ---
 
@@ -455,11 +455,11 @@ fun ref prepend_node(
 ```
 #### Parameters
 
-*   node: [ListNode](collections-ListNode.md)\[A\] ref
+*   node: [ListNode](collections-ListNode)\[A\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -483,11 +483,11 @@ fun ref append_node(
 ```
 #### Parameters
 
-*   node: [ListNode](collections-ListNode.md)\[A\] ref
+*   node: [ListNode](collections-ListNode)\[A\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -511,11 +511,11 @@ fun ref append_list(
 ```
 #### Parameters
 
-*   that: [List](collections-List.md)\[A\] ref
+*   that: [List](collections-List)\[A\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -539,11 +539,11 @@ fun ref prepend_list(
 ```
 #### Parameters
 
-*   that: [List](collections-List.md)\[A\] ref
+*   that: [List](collections-List)\[A\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -570,7 +570,7 @@ fun ref push(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -620,7 +620,7 @@ fun ref unshift(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -673,13 +673,13 @@ fun ref append(
 ```
 #### Parameters
 
-*   seq: ([ReadSeq](builtin-ReadSeq.md)\[A\] box & [ReadElement](builtin-ReadElement.md)\[A^\] box)
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   seq: ([ReadSeq](builtin-ReadSeq)\[A\] box & [ReadElement](builtin-ReadElement)\[A^\] box)
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -710,13 +710,13 @@ fun ref concat(
 ```
 #### Parameters
 
-*   iter: [Iterator](builtin-Iterator.md)\[A^\] ref
-*   offset: [USize](builtin-USize.md) val = 0
-*   len: [USize](builtin-USize.md) val = call
+*   iter: [Iterator](builtin-Iterator)\[A^\] ref
+*   offset: [USize](builtin-USize) val = 0
+*   len: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -740,11 +740,11 @@ fun ref truncate(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -769,7 +769,7 @@ fun box clone()
 
 #### Returns
 
-* [List](collections-List.md)\[this->A!\] ref^
+* [List](collections-List)\[this->A!\] ref^
 
 ---
 
@@ -796,7 +796,7 @@ fun box map[B: B](
 
 #### Returns
 
-* [List](collections-List.md)\[B\] ref^
+* [List](collections-List)\[B\] ref^
 
 ---
 
@@ -824,7 +824,7 @@ fun box flat_map[B: B](
 
 #### Returns
 
-* [List](collections-List.md)\[B\] ref^
+* [List](collections-List)\[B\] ref^
 
 ---
 
@@ -851,7 +851,7 @@ fun box filter(
 
 #### Returns
 
-* [List](collections-List.md)\[this->A!\] ref^
+* [List](collections-List)\[this->A!\] ref^
 
 ---
 
@@ -911,7 +911,7 @@ fun box every(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -938,7 +938,7 @@ fun box exists(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -967,7 +967,7 @@ fun box partition(
 
 #### Returns
 
-* ([List](collections-List.md)\[this->A!\] ref^ , [List](collections-List.md)\[this->A!\] ref^)
+* ([List](collections-List)\[this->A!\] ref^ , [List](collections-List)\[this->A!\] ref^)
 
 ---
 
@@ -990,11 +990,11 @@ fun box drop(
 ```
 #### Parameters
 
-*   n: [USize](builtin-USize.md) val
+*   n: [USize](builtin-USize) val
 
 #### Returns
 
-* [List](collections-List.md)\[this->A!\] ref^
+* [List](collections-List)\[this->A!\] ref^
 
 ---
 
@@ -1017,11 +1017,11 @@ fun box take(
 ```
 #### Parameters
 
-*   n: [USize](builtin-USize.md) val
+*   n: [USize](builtin-USize) val
 
 #### Returns
 
-* [List](collections-List.md)\[this->A!\] ref
+* [List](collections-List)\[this->A!\] ref
 
 ---
 
@@ -1048,7 +1048,7 @@ fun box take_while(
 
 #### Returns
 
-* [List](collections-List.md)\[this->A!\] ref^
+* [List](collections-List)\[this->A!\] ref^
 
 ---
 
@@ -1071,11 +1071,11 @@ fun box reverse()
 
 #### Returns
 
-* [List](collections-List.md)\[this->A!\] ref^
+* [List](collections-List)\[this->A!\] ref^
 
 ---
 
-### contains\[optional B: (A & [HasEq](builtin-HasEq.md)\[A!\] #read)\]
+### contains\[optional B: (A & [HasEq](builtin-HasEq)\[A!\] #read)\]
 <span class="source-link">[[Source]](src/collections/list.md#L788)</span>
 
 
@@ -1098,7 +1098,7 @@ fun box contains[optional B: (A & HasEq[A!] #read)](
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1121,7 +1121,7 @@ fun box nodes()
 
 #### Returns
 
-* [ListNodes](collections-ListNodes.md)\[A, this->[ListNode](collections-ListNode.md)\[A\] ref\] ref^
+* [ListNodes](collections-ListNodes)\[A, this->[ListNode](collections-ListNode)\[A\] ref\] ref^
 
 ---
 
@@ -1144,7 +1144,7 @@ fun box rnodes()
 
 #### Returns
 
-* [ListNodes](collections-ListNodes.md)\[A, this->[ListNode](collections-ListNode.md)\[A\] ref\] ref^
+* [ListNodes](collections-ListNodes)\[A, this->[ListNode](collections-ListNode)\[A\] ref\] ref^
 
 ---
 
@@ -1167,7 +1167,7 @@ fun box values()
 
 #### Returns
 
-* [ListValues](collections-ListValues.md)\[A, this->[ListNode](collections-ListNode.md)\[A\] ref\] ref^
+* [ListValues](collections-ListValues)\[A, this->[ListNode](collections-ListNode)\[A\] ref\] ref^
 
 ---
 
@@ -1190,7 +1190,7 @@ fun box rvalues()
 
 #### Returns
 
-* [ListValues](collections-ListValues.md)\[A, this->[ListNode](collections-ListNode.md)\[A\] ref\] ref^
+* [ListValues](collections-ListValues)\[A, this->[ListNode](collections-ListNode)\[A\] ref\] ref^
 
 ---
 

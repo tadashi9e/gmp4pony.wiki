@@ -21,7 +21,7 @@ actor Main
       512)
 ```
 
-**Note:** For reading user input from a terminal, use the [term](term--index.md) package.
+**Note:** For reading user input from a terminal, use the [term](term--index) package.
 
 
 ```pony
@@ -31,7 +31,7 @@ actor tag Stdin is
 
 #### Implements
 
-* [AsioEventNotify](builtin-AsioEventNotify.md) tag
+* [AsioEventNotify](builtin-AsioEventNotify) tag
 
 ---
 
@@ -52,8 +52,8 @@ be apply(
 ```
 #### Parameters
 
-*   notify: ([InputNotify](builtin-InputNotify.md) iso | [None](builtin-None.md) val)
-*   chunk_size: [USize](builtin-USize.md) val = 32
+*   notify: ([InputNotify](builtin-InputNotify) iso | [None](builtin-None) val)
+*   chunk_size: [USize](builtin-USize) val = 32
 
 ---
 

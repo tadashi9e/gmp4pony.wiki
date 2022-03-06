@@ -1,4 +1,4 @@
-# Sort\[A: [Seq](builtin-Seq.md)\[B\] ref, B: [Comparable](builtin-Comparable.md)\[B\] #read\]
+# Sort\[A: [Seq](builtin-Seq)\[B\] ref, B: [Comparable](builtin-Comparable)\[B\] #read\]
 <span class="source-link">[[Source]](src/collections/sort.md#L1)</span>
 
 Implementation of dual-pivot quicksort.  It operates in-place on the provided Seq, using 
@@ -54,7 +54,7 @@ new val create()
 
 #### Returns
 
-* [Sort](collections-Sort.md)\[A, B\] val^
+* [Sort](collections-Sort)\[A, B\] val^
 
 ---
 
@@ -93,11 +93,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [Sort](collections-Sort.md)\[A, B\] val
+*   that: [Sort](collections-Sort)\[A, B\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -112,11 +112,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [Sort](collections-Sort.md)\[A, B\] val
+*   that: [Sort](collections-Sort)\[A, B\] val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

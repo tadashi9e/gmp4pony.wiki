@@ -24,7 +24,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -43,7 +43,7 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -66,7 +66,7 @@ fun box values()
 
 #### Returns
 
-* [Iterator](builtin-Iterator.md)\[this->A\] ref^
+* [Iterator](builtin-Iterator)\[this->A\] ref^
 
 ---
 

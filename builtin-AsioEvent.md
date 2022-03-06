@@ -21,7 +21,7 @@ new val create()
 
 #### Returns
 
-* [AsioEvent](builtin-AsioEvent.md) val^
+* [AsioEvent](builtin-AsioEvent) val^
 
 ---
 
@@ -41,7 +41,7 @@ fun box none()
 
 #### Returns
 
-* [Pointer](builtin-Pointer.md)\[[AsioEvent](builtin-AsioEvent.md) val\] tag
+* [Pointer](builtin-Pointer)\[[AsioEvent](builtin-AsioEvent) val\] tag
 
 ---
 
@@ -59,11 +59,11 @@ fun box readable(
 ```
 #### Parameters
 
-*   flags: [U32](builtin-U32.md) val
+*   flags: [U32](builtin-U32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -81,11 +81,11 @@ fun box writeable(
 ```
 #### Parameters
 
-*   flags: [U32](builtin-U32.md) val
+*   flags: [U32](builtin-U32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -103,11 +103,11 @@ fun box disposable(
 ```
 #### Parameters
 
-*   flags: [U32](builtin-U32.md) val
+*   flags: [U32](builtin-U32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -125,11 +125,11 @@ fun box oneshotable(
 ```
 #### Parameters
 
-*   flags: [U32](builtin-U32.md) val
+*   flags: [U32](builtin-U32) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -144,7 +144,7 @@ fun box dispose()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -159,7 +159,7 @@ fun box read()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -174,7 +174,7 @@ fun box write()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -189,7 +189,7 @@ fun box timer()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -204,7 +204,7 @@ fun box signal()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -219,7 +219,7 @@ fun box read_write()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -234,7 +234,7 @@ fun box oneshot()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -249,7 +249,7 @@ fun box read_write_oneshot()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -264,11 +264,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [AsioEvent](builtin-AsioEvent.md) val
+*   that: [AsioEvent](builtin-AsioEvent) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -283,11 +283,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [AsioEvent](builtin-AsioEvent.md) val
+*   that: [AsioEvent](builtin-AsioEvent) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

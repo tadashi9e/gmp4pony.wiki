@@ -1,4 +1,4 @@
-# Set\[A: ([Hashable](collections-Hashable.md) #read & [Equatable](builtin-Equatable.md)\[A\] #read)\]
+# Set\[A: ([Hashable](collections-Hashable) #read & [Equatable](builtin-Equatable)\[A\] #read)\]
 <span class="source-link">[[Source]](src/collections/set.md#L1)</span>
 ```pony
 type Set[A: (Hashable #read & Equatable[A] #read)] is
@@ -7,7 +7,7 @@ type Set[A: (Hashable #read & Equatable[A] #read)] is
 
 #### Type Alias For
 
-* [HashSet](collections-HashSet.md)\[A, [HashEq](collections-HashEq.md)\[A\] val\] ref
+* [HashSet](collections-HashSet)\[A, [HashEq](collections-HashEq)\[A\] val\] ref
 
 ---
 

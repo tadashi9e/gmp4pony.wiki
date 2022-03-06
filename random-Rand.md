@@ -7,7 +7,7 @@ type Rand is
 
 #### Type Alias For
 
-* [XorOshiro128Plus](random-XorOshiro128Plus.md) ref
+* [XorOshiro128Plus](random-XorOshiro128Plus) ref
 
 ---
 

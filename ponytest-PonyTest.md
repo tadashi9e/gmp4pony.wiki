@@ -27,12 +27,12 @@ new tag create(
 ```
 #### Parameters
 
-*   env: [Env](builtin-Env.md) val
-*   list: [TestList](ponytest-TestList.md) tag
+*   env: [Env](builtin-Env) val
+*   list: [TestList](ponytest-TestList) tag
 
 #### Returns
 
-* [PonyTest](ponytest-PonyTest.md) tag^
+* [PonyTest](ponytest-PonyTest) tag^
 
 ---
 
@@ -51,7 +51,7 @@ be apply(
 ```
 #### Parameters
 
-*   test: [UnitTest](ponytest-UnitTest.md) iso
+*   test: [UnitTest](ponytest-UnitTest) iso
 
 ---
 

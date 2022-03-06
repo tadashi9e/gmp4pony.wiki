@@ -24,17 +24,17 @@ new ref create(
 ```
 #### Parameters
 
-*   from: [Random](random-Random.md) ref
+*   from: [Random](random-Random) ref
 
 #### Returns
 
-* [Dice](random-Dice.md) ref^
+* [Dice](random-Dice) ref^
 
 ---
 
 ## Public fields
 
-### var r: [Random](random-Random.md) ref
+### var r: [Random](random-Random) ref
 <span class="source-link">[[Source]](src/random/dice.md#L5)</span>
 
 
@@ -60,12 +60,12 @@ fun ref apply(
 ```
 #### Parameters
 
-*   count: [U64](builtin-U64.md) val
-*   sides: [U64](builtin-U64.md) val
+*   count: [U64](builtin-U64) val
+*   sides: [U64](builtin-U64) val
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 

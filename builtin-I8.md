@@ -7,7 +7,7 @@ primitive val I8 is
 
 #### Implements
 
-* [SignedInteger](builtin-SignedInteger.md)\[[I8](builtin-I8.md) val, [U8](builtin-U8.md) val\] val
+* [SignedInteger](builtin-SignedInteger)\[[I8](builtin-I8) val, [U8](builtin-U8) val\] val
 
 ---
 
@@ -24,15 +24,15 @@ new val create(
 ```
 #### Parameters
 
-*   value: [I8](builtin-I8.md) val
+*   value: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val^
+* [I8](builtin-I8) val^
 
 ---
 
-### from\[A: (([I8](builtin-I8.md) val | [I16](builtin-I16.md) val | [I32](builtin-I32.md) val | [I64](builtin-I64.md) val | [I128](builtin-I128.md) val | [ILong](builtin-ILong.md) val | [ISize](builtin-ISize.md) val | [U8](builtin-U8.md) val | [U16](builtin-U16.md) val | [U32](builtin-U32.md) val | [U64](builtin-U64.md) val | [U128](builtin-U128.md) val | [ULong](builtin-ULong.md) val | [USize](builtin-USize.md) val | [F32](builtin-F32.md) val | [F64](builtin-F64.md) val) & [Real](builtin-Real.md)\[A\] val)\]
+### from\[A: (([I8](builtin-I8) val | [I16](builtin-I16) val | [I32](builtin-I32) val | [I64](builtin-I64) val | [I128](builtin-I128) val | [ILong](builtin-ILong) val | [ISize](builtin-ISize) val | [U8](builtin-U8) val | [U16](builtin-U16) val | [U32](builtin-U32) val | [U64](builtin-U64) val | [U128](builtin-U128) val | [ULong](builtin-ULong) val | [USize](builtin-USize) val | [F32](builtin-F32) val | [F64](builtin-F64) val) & [Real](builtin-Real)\[A\] val)\]
 <span class="source-link">[[Source]](src/builtin/signed.md#L18)</span>
 
 
@@ -52,7 +52,7 @@ new val from[A: ((I8 val | I16 val | I32 val |
 
 #### Returns
 
-* [I8](builtin-I8.md) val^
+* [I8](builtin-I8) val^
 
 ---
 
@@ -67,7 +67,7 @@ new val min_value()
 
 #### Returns
 
-* [I8](builtin-I8.md) val^
+* [I8](builtin-I8) val^
 
 ---
 
@@ -82,7 +82,7 @@ new val max_value()
 
 #### Returns
 
-* [I8](builtin-I8.md) val^
+* [I8](builtin-I8) val^
 
 ---
 
@@ -99,7 +99,7 @@ fun box abs()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -114,7 +114,7 @@ fun box bit_reverse()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -129,7 +129,7 @@ fun box bswap()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -144,7 +144,7 @@ fun box popcount()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -159,7 +159,7 @@ fun box clz()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -174,7 +174,7 @@ fun box ctz()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -193,7 +193,7 @@ fun box clz_unsafe()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -212,7 +212,7 @@ fun box ctz_unsafe()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -227,7 +227,7 @@ fun box bitwidth()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -242,7 +242,7 @@ fun box bytewidth()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -257,11 +257,11 @@ fun box min(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -276,11 +276,11 @@ fun box max(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -295,11 +295,11 @@ fun box fld(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -314,11 +314,11 @@ fun box fld_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -333,11 +333,11 @@ fun box mod(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -352,11 +352,11 @@ fun box mod_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -371,11 +371,11 @@ fun box addc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -390,11 +390,11 @@ fun box subc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -409,11 +409,11 @@ fun box mulc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -428,11 +428,11 @@ fun box divc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -447,11 +447,11 @@ fun box remc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -466,11 +466,11 @@ fun box fldc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -485,11 +485,11 @@ fun box modc(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [Bool](builtin-Bool.md) val)
+* ([I8](builtin-I8) val , [Bool](builtin-Bool) val)
 
 ---
 
@@ -504,11 +504,11 @@ fun box add_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -523,11 +523,11 @@ fun box sub_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -542,11 +542,11 @@ fun box mul_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -561,11 +561,11 @@ fun box div_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -580,11 +580,11 @@ fun box rem_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -599,11 +599,11 @@ fun box divrem_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [I8](builtin-I8.md) val) ?
+* ([I8](builtin-I8) val , [I8](builtin-I8) val) ?
 
 ---
 
@@ -618,11 +618,11 @@ fun box fld_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -637,11 +637,11 @@ fun box mod_partial(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val ?
+* [I8](builtin-I8) val ?
 
 ---
 
@@ -656,11 +656,11 @@ fun box shl(
 ```
 #### Parameters
 
-*   y: [U8](builtin-U8.md) val
+*   y: [U8](builtin-U8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -675,11 +675,11 @@ fun box shr(
 ```
 #### Parameters
 
-*   y: [U8](builtin-U8.md) val
+*   y: [U8](builtin-U8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -694,11 +694,11 @@ fun box shl_unsafe(
 ```
 #### Parameters
 
-*   y: [U8](builtin-U8.md) val
+*   y: [U8](builtin-U8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -713,11 +713,11 @@ fun box shr_unsafe(
 ```
 #### Parameters
 
-*   y: [U8](builtin-U8.md) val
+*   y: [U8](builtin-U8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -732,7 +732,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -747,11 +747,11 @@ fun box add_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -766,11 +766,11 @@ fun box sub_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -785,11 +785,11 @@ fun box mul_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -804,11 +804,11 @@ fun box div_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -823,11 +823,11 @@ fun box divrem_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [I8](builtin-I8.md) val)
+* ([I8](builtin-I8) val , [I8](builtin-I8) val)
 
 ---
 
@@ -842,11 +842,11 @@ fun box rem_unsafe(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -861,7 +861,7 @@ fun box neg_unsafe()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -876,11 +876,11 @@ fun box op_and(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -895,11 +895,11 @@ fun box op_or(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -914,11 +914,11 @@ fun box op_xor(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -933,7 +933,7 @@ fun box op_not()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -948,11 +948,11 @@ fun box add(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -967,11 +967,11 @@ fun box sub(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -986,11 +986,11 @@ fun box mul(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1005,11 +1005,11 @@ fun box div(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1024,11 +1024,11 @@ fun box divrem(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* ([I8](builtin-I8.md) val , [I8](builtin-I8.md) val)
+* ([I8](builtin-I8) val , [I8](builtin-I8) val)
 
 ---
 
@@ -1043,11 +1043,11 @@ fun box rem(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1062,7 +1062,7 @@ fun box neg()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1077,11 +1077,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1096,11 +1096,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1115,11 +1115,11 @@ fun box lt(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1134,11 +1134,11 @@ fun box le(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1153,11 +1153,11 @@ fun box ge(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1172,11 +1172,11 @@ fun box gt(
 ```
 #### Parameters
 
-*   y: [I8](builtin-I8.md) val
+*   y: [I8](builtin-I8) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -1191,7 +1191,7 @@ fun box hash()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1206,7 +1206,7 @@ fun box hash64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1221,7 +1221,7 @@ fun box i8()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1236,7 +1236,7 @@ fun box i16()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -1251,7 +1251,7 @@ fun box i32()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -1266,7 +1266,7 @@ fun box i64()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -1281,7 +1281,7 @@ fun box i128()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -1296,7 +1296,7 @@ fun box ilong()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -1311,7 +1311,7 @@ fun box isize()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
@@ -1326,7 +1326,7 @@ fun box u8()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -1341,7 +1341,7 @@ fun box u16()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -1356,7 +1356,7 @@ fun box u32()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -1371,7 +1371,7 @@ fun box u64()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1386,7 +1386,7 @@ fun box u128()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -1401,7 +1401,7 @@ fun box ulong()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -1416,7 +1416,7 @@ fun box usize()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1431,7 +1431,7 @@ fun box f32()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1446,7 +1446,7 @@ fun box f64()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -1461,7 +1461,7 @@ fun box i8_unsafe()
 
 #### Returns
 
-* [I8](builtin-I8.md) val
+* [I8](builtin-I8) val
 
 ---
 
@@ -1476,7 +1476,7 @@ fun box i16_unsafe()
 
 #### Returns
 
-* [I16](builtin-I16.md) val
+* [I16](builtin-I16) val
 
 ---
 
@@ -1491,7 +1491,7 @@ fun box i32_unsafe()
 
 #### Returns
 
-* [I32](builtin-I32.md) val
+* [I32](builtin-I32) val
 
 ---
 
@@ -1506,7 +1506,7 @@ fun box i64_unsafe()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -1521,7 +1521,7 @@ fun box i128_unsafe()
 
 #### Returns
 
-* [I128](builtin-I128.md) val
+* [I128](builtin-I128) val
 
 ---
 
@@ -1536,7 +1536,7 @@ fun box ilong_unsafe()
 
 #### Returns
 
-* [ILong](builtin-ILong.md) val
+* [ILong](builtin-ILong) val
 
 ---
 
@@ -1551,7 +1551,7 @@ fun box isize_unsafe()
 
 #### Returns
 
-* [ISize](builtin-ISize.md) val
+* [ISize](builtin-ISize) val
 
 ---
 
@@ -1566,7 +1566,7 @@ fun box u8_unsafe()
 
 #### Returns
 
-* [U8](builtin-U8.md) val
+* [U8](builtin-U8) val
 
 ---
 
@@ -1581,7 +1581,7 @@ fun box u16_unsafe()
 
 #### Returns
 
-* [U16](builtin-U16.md) val
+* [U16](builtin-U16) val
 
 ---
 
@@ -1596,7 +1596,7 @@ fun box u32_unsafe()
 
 #### Returns
 
-* [U32](builtin-U32.md) val
+* [U32](builtin-U32) val
 
 ---
 
@@ -1611,7 +1611,7 @@ fun box u64_unsafe()
 
 #### Returns
 
-* [U64](builtin-U64.md) val
+* [U64](builtin-U64) val
 
 ---
 
@@ -1626,7 +1626,7 @@ fun box u128_unsafe()
 
 #### Returns
 
-* [U128](builtin-U128.md) val
+* [U128](builtin-U128) val
 
 ---
 
@@ -1641,7 +1641,7 @@ fun box ulong_unsafe()
 
 #### Returns
 
-* [ULong](builtin-ULong.md) val
+* [ULong](builtin-ULong) val
 
 ---
 
@@ -1656,7 +1656,7 @@ fun box usize_unsafe()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -1671,7 +1671,7 @@ fun box f32_unsafe()
 
 #### Returns
 
-* [F32](builtin-F32.md) val
+* [F32](builtin-F32) val
 
 ---
 
@@ -1686,7 +1686,7 @@ fun box f64_unsafe()
 
 #### Returns
 
-* [F64](builtin-F64.md) val
+* [F64](builtin-F64) val
 
 ---
 
@@ -1701,11 +1701,11 @@ fun box compare(
 ```
 #### Parameters
 
-*   that: [I8](builtin-I8.md) val
+*   that: [I8](builtin-I8) val
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 

@@ -11,7 +11,7 @@ type MapIs[K: K, V: V] is
 
 #### Type Alias For
 
-* [HashMap](collections-HashMap.md)\[K, V, [HashIs](collections-HashIs.md)\[K\] val\] ref
+* [HashMap](collections-HashMap)\[K, V, [HashIs](collections-HashIs)\[K\] val\] ref
 
 ---
 

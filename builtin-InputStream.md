@@ -25,8 +25,8 @@ be apply(
 ```
 #### Parameters
 
-*   notify: ([InputNotify](builtin-InputNotify.md) iso | [None](builtin-None.md) val)
-*   chunk_size: [USize](builtin-USize.md) val = 32
+*   notify: ([InputNotify](builtin-InputNotify) iso | [None](builtin-None) val)
+*   chunk_size: [USize](builtin-USize) val = 32
 
 ---
 

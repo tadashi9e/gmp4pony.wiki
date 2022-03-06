@@ -27,74 +27,74 @@ new ref create(
 ```
 #### Parameters
 
-*   seconds: [I64](builtin-I64.md) val = 0
-*   nanoseconds: [I64](builtin-I64.md) val = 0
+*   seconds: [I64](builtin-I64) val = 0
+*   nanoseconds: [I64](builtin-I64) val = 0
 
 #### Returns
 
-* [PosixDate](time-PosixDate.md) ref^
+* [PosixDate](time-PosixDate) ref^
 
 ---
 
 ## Public fields
 
-### var nsec: [I32](builtin-I32.md) val
+### var nsec: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L11)</span>
 
 
 
 ---
 
-### var sec: [I32](builtin-I32.md) val
+### var sec: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L12)</span>
 
 
 
 ---
 
-### var min: [I32](builtin-I32.md) val
+### var min: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L13)</span>
 
 
 
 ---
 
-### var hour: [I32](builtin-I32.md) val
+### var hour: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L14)</span>
 
 
 
 ---
 
-### var day_of_month: [I32](builtin-I32.md) val
+### var day_of_month: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L15)</span>
 
 
 
 ---
 
-### var month: [I32](builtin-I32.md) val
+### var month: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L16)</span>
 
 
 
 ---
 
-### var year: [I32](builtin-I32.md) val
+### var year: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L17)</span>
 
 
 
 ---
 
-### var day_of_week: [I32](builtin-I32.md) val
+### var day_of_week: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L18)</span>
 
 
 
 ---
 
-### var day_of_year: [I32](builtin-I32.md) val
+### var day_of_year: [I32](builtin-I32) val
 <span class="source-link">[[Source]](src/time/posix_date.md#L19)</span>
 
 
@@ -117,7 +117,7 @@ fun box time()
 
 #### Returns
 
-* [I64](builtin-I64.md) val
+* [I64](builtin-I64) val
 
 ---
 
@@ -138,7 +138,7 @@ fun ref normal()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -156,11 +156,11 @@ fun box format(
 ```
 #### Parameters
 
-*   fmt: [String](builtin-String.md) val
+*   fmt: [String](builtin-String) val
 
 #### Returns
 
-* [String](builtin-String.md) val ?
+* [String](builtin-String) val ?
 
 ---
 

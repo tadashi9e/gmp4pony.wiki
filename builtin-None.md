@@ -7,7 +7,7 @@ primitive val None is
 
 #### Implements
 
-* [Stringable](builtin-Stringable.md) box
+* [Stringable](builtin-Stringable) box
 
 ---
 
@@ -24,7 +24,7 @@ new val create()
 
 #### Returns
 
-* [None](builtin-None.md) val^
+* [None](builtin-None) val^
 
 ---
 
@@ -41,7 +41,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -56,11 +56,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [None](builtin-None.md) val
+*   that: [None](builtin-None) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -75,11 +75,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [None](builtin-None.md) val
+*   that: [None](builtin-None) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

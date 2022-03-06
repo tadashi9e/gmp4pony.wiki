@@ -22,7 +22,7 @@ new val create()
 
 #### Returns
 
-* [DoNotOptimise](builtin-DoNotOptimise.md) val^
+* [DoNotOptimise](builtin-DoNotOptimise) val^
 
 ---
 
@@ -47,7 +47,7 @@ fun box apply[A: A](
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -66,7 +66,7 @@ fun box observe()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -81,11 +81,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [DoNotOptimise](builtin-DoNotOptimise.md) val
+*   that: [DoNotOptimise](builtin-DoNotOptimise) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -100,11 +100,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [DoNotOptimise](builtin-DoNotOptimise.md) val
+*   that: [DoNotOptimise](builtin-DoNotOptimise) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

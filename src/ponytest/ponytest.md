@@ -186,13 +186,13 @@ class iso _I8AddTest is UnitTest
 
 ### Set Up
 
-Any kind of fixture or environment necessary for executing a [UnitTest](ponytest-UnitTest.md)
+Any kind of fixture or environment necessary for executing a [UnitTest](ponytest-UnitTest)
 can be set up either in the tests constructor or in a function called [set_up()](ponytest-UnitTest.md#set_up).
 
 [set_up()](ponytest-UnitTest.md#set_up) is called before the test is executed. It is partial,
 if it errors, the test is not executed but reported as failing during set up.
-The test's [TestHelper](ponytest-TestHelper.md) is handed to [set_up()](ponytest-UnitTest.md#set_up)
-in order to log messages or access the tests [Env](builtin-Env.md) via [TestHelper.env](ponytest-TestHelper.md#let-env-env-val).
+The test's [TestHelper](ponytest-TestHelper) is handed to [set_up()](ponytest-UnitTest.md#set_up)
+in order to log messages or access the tests [Env](builtin-Env) via [TestHelper.env](ponytest-TestHelper.md#let-env-env-val).
 
 ### Tear Down
 
@@ -208,7 +208,7 @@ When a test is in an exclusion group, the [tear_down()](ponytest-UnitTest.md#tea
 of the tests run. The next test in the exclusion group will not start until
 after [tear_down()](ponytest-UnitTest.md#tear_down) returns on the current test.
 
-The test's [TestHelper](ponytest-TestHelper.md) is handed to [tear_down()](ponytest-UnitTest.md#tear_down) and it is permitted to log
+The test's [TestHelper](ponytest-TestHelper) is handed to [tear_down()](ponytest-UnitTest.md#tear_down) and it is permitted to log
 messages and call assert functions during tear down.
 
 ### Example

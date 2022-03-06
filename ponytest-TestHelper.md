@@ -22,14 +22,14 @@ class val TestHelper
 
 ## Public fields
 
-### let env: [Env](builtin-Env.md) val
+### let env: [Env](builtin-Env) val
 <span class="source-link">[[Source]](src/ponytest/test_helper.md#L22)</span>
 
 The process environment.
 
-This is useful for getting the [root authority](builtin-AmbientAuth.md) in
-order to access the filesystem (See [files](files--index.md)) or the network
-(See [net](net--index.md)) in your tests.
+This is useful for getting the [root authority](builtin-AmbientAuth) in
+order to access the filesystem (See [files](files--index)) or the network
+(See [net](net--index)) in your tests.
 
 
 
@@ -61,12 +61,12 @@ fun box log(
 ```
 #### Parameters
 
-*   msg: [String](builtin-String.md) val
-*   verbose: [Bool](builtin-Bool.md) val = false
+*   msg: [String](builtin-String) val
+*   verbose: [Bool](builtin-Bool) val = false
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -84,11 +84,11 @@ fun box fail(
 ```
 #### Parameters
 
-*   msg: [String](builtin-String.md) val = "Test failed"
+*   msg: [String](builtin-String) val = "Test failed"
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -108,13 +108,13 @@ fun box assert_true(
 ```
 #### Parameters
 
-*   actual: [Bool](builtin-Bool.md) val
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   actual: [Bool](builtin-Bool) val
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -134,13 +134,13 @@ fun box assert_false(
 ```
 #### Parameters
 
-*   actual: [Bool](builtin-Bool.md) val
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   actual: [Bool](builtin-Bool) val
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -160,13 +160,13 @@ fun box assert_error(
 ```
 #### Parameters
 
-*   test: [ITest](ponytest-ITest.md) box
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   test: [ITest](ponytest-ITest) box
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -186,13 +186,13 @@ fun box assert_no_error(
 ```
 #### Parameters
 
-*   test: [ITest](ponytest-ITest.md) box
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   test: [ITest](ponytest-ITest) box
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -215,16 +215,16 @@ fun box assert_is[A: A](
 
 *   expect: A
 *   actual: A
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
-### assert_eq\[A: ([Equatable](builtin-Equatable.md)\[A\] #read & [Stringable](builtin-Stringable.md) #read)\]
+### assert_eq\[A: ([Equatable](builtin-Equatable)\[A\] #read & [Stringable](builtin-Stringable) #read)\]
 <span class="source-link">[[Source]](src/ponytest/test_helper.md#L154)</span>
 
 
@@ -243,12 +243,12 @@ fun box assert_eq[A: (Equatable[A] #read & Stringable #read)](
 
 *   expect: A
 *   actual: A
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -271,16 +271,16 @@ fun box assert_isnt[A: A](
 
 *   not_expect: A
 *   actual: A
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
-### assert_ne\[A: ([Equatable](builtin-Equatable.md)\[A\] #read & [Stringable](builtin-Stringable.md) #read)\]
+### assert_ne\[A: ([Equatable](builtin-Equatable)\[A\] #read & [Stringable](builtin-Stringable) #read)\]
 <span class="source-link">[[Source]](src/ponytest/test_helper.md#L216)</span>
 
 
@@ -299,16 +299,16 @@ fun box assert_ne[A: (Equatable[A] #read & Stringable #read)](
 
 *   not_expect: A
 *   actual: A
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
-### assert_array_eq\[A: ([Equatable](builtin-Equatable.md)\[A\] #read & [Stringable](builtin-Stringable.md) #read)\]
+### assert_array_eq\[A: ([Equatable](builtin-Equatable)\[A\] #read & [Stringable](builtin-Stringable) #read)\]
 <span class="source-link">[[Source]](src/ponytest/test_helper.md#L244)</span>
 
 
@@ -336,18 +336,18 @@ fun box assert_array_eq[A: (Equatable[A] #read & Stringable #read)](
 ```
 #### Parameters
 
-*   expect: [ReadSeq](builtin-ReadSeq.md)\[A\] box
-*   actual: [ReadSeq](builtin-ReadSeq.md)\[A\] box
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   expect: [ReadSeq](builtin-ReadSeq)\[A\] box
+*   actual: [ReadSeq](builtin-ReadSeq)\[A\] box
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
-### assert_array_eq_unordered\[A: ([Equatable](builtin-Equatable.md)\[A\] #read & [Stringable](builtin-Stringable.md) #read)\]
+### assert_array_eq_unordered\[A: ([Equatable](builtin-Equatable)\[A\] #read & [Stringable](builtin-Stringable) #read)\]
 <span class="source-link">[[Source]](src/ponytest/test_helper.md#L297)</span>
 
 
@@ -375,14 +375,14 @@ fun box assert_array_eq_unordered[A: (Equatable[A] #read & Stringable #read)](
 ```
 #### Parameters
 
-*   expect: [ReadSeq](builtin-ReadSeq.md)\[A\] box
-*   actual: [ReadSeq](builtin-ReadSeq.md)\[A\] box
-*   msg: [String](builtin-String.md) val = ""
-*   loc: [SourceLoc](builtin-SourceLoc.md) val = __loc
+*   expect: [ReadSeq](builtin-ReadSeq)\[A\] box
+*   actual: [ReadSeq](builtin-ReadSeq)\[A\] box
+*   msg: [String](builtin-String) val = ""
+*   loc: [SourceLoc](builtin-SourceLoc) val = __loc
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -404,11 +404,11 @@ fun box long_test(
 ```
 #### Parameters
 
-*   timeout: [U64](builtin-U64.md) val
+*   timeout: [U64](builtin-U64) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -435,11 +435,11 @@ fun box complete(
 ```
 #### Parameters
 
-*   success: [Bool](builtin-Bool.md) val
+*   success: [Bool](builtin-Bool) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -465,11 +465,11 @@ fun box expect_action(
 ```
 #### Parameters
 
-*   name: [String](builtin-String.md) val
+*   name: [String](builtin-String) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -495,11 +495,11 @@ fun box complete_action(
 ```
 #### Parameters
 
-*   name: [String](builtin-String.md) val
+*   name: [String](builtin-String) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -523,11 +523,11 @@ fun box fail_action(
 ```
 #### Parameters
 
-*   name: [String](builtin-String.md) val
+*   name: [String](builtin-String) val
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -548,11 +548,11 @@ fun box dispose_when_done(
 ```
 #### Parameters
 
-*   disposable: [DisposableActor](builtin-DisposableActor.md) tag
+*   disposable: [DisposableActor](builtin-DisposableActor) tag
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 

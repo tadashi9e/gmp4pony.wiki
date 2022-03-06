@@ -32,11 +32,11 @@ fun tag tests(
 ```
 #### Parameters
 
-*   test: [PonyTest](ponytest-PonyTest.md) tag
+*   test: [PonyTest](ponytest-PonyTest) tag
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 

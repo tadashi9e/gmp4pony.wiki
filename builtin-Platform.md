@@ -17,7 +17,7 @@ new val create()
 
 #### Returns
 
-* [Platform](builtin-Platform.md) val^
+* [Platform](builtin-Platform) val^
 
 ---
 
@@ -34,7 +34,7 @@ fun box bsd()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -49,7 +49,7 @@ fun box freebsd()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -64,7 +64,7 @@ fun box dragonfly()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -79,7 +79,7 @@ fun box openbsd()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -94,7 +94,7 @@ fun box linux()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -109,7 +109,7 @@ fun box osx()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -124,7 +124,7 @@ fun box posix()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -139,7 +139,7 @@ fun box windows()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -154,7 +154,7 @@ fun box x86()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -169,7 +169,7 @@ fun box arm()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -184,7 +184,7 @@ fun box lp64()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -199,7 +199,7 @@ fun box llp64()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -214,7 +214,7 @@ fun box ilp32()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -229,7 +229,7 @@ fun box bigendian()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -244,7 +244,7 @@ fun box littleendian()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -259,7 +259,7 @@ fun box native128()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -274,7 +274,7 @@ fun box debug()
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -289,11 +289,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [Platform](builtin-Platform.md) val
+*   that: [Platform](builtin-Platform) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -308,11 +308,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [Platform](builtin-Platform.md) val
+*   that: [Platform](builtin-Platform) val
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

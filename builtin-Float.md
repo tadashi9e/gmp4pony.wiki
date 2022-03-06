@@ -7,7 +7,7 @@ type Float is
 
 #### Type Alias For
 
-* ([F32](builtin-F32.md) val | [F64](builtin-F64.md) val)
+* ([F32](builtin-F32) val | [F64](builtin-F64) val)
 
 ---
 

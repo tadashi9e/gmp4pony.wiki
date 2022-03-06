@@ -7,7 +7,7 @@ primitive val Greater is
 
 #### Implements
 
-* [Equatable](builtin-Equatable.md)\[([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)\] ref
+* [Equatable](builtin-Equatable)\[([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)\] ref
 
 ---
 
@@ -24,7 +24,7 @@ new val create()
 
 #### Returns
 
-* [Greater](builtin-Greater.md) val^
+* [Greater](builtin-Greater) val^
 
 ---
 
@@ -41,7 +41,7 @@ fun box string()
 
 #### Returns
 
-* [String](builtin-String.md) iso^
+* [String](builtin-String) iso^
 
 ---
 
@@ -56,11 +56,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+*   that: ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -75,11 +75,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+*   that: ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 

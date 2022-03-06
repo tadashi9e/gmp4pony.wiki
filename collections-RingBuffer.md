@@ -25,11 +25,11 @@ new ref create(
 ```
 #### Parameters
 
-*   len: [USize](builtin-USize.md) val
+*   len: [USize](builtin-USize) val
 
 #### Returns
 
-* [RingBuffer](collections-RingBuffer.md)\[A\] ref^
+* [RingBuffer](collections-RingBuffer)\[A\] ref^
 
 ---
 
@@ -50,7 +50,7 @@ fun box head()
 
 #### Returns
 
-* [USize](builtin-USize.md) val ?
+* [USize](builtin-USize) val ?
 
 ---
 
@@ -68,7 +68,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -86,7 +86,7 @@ fun box space()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -105,7 +105,7 @@ fun box apply(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -132,7 +132,7 @@ fun ref push(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -150,7 +150,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 

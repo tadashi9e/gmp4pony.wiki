@@ -1,4 +1,4 @@
-# HashSet\[A: A, H: [HashFunction](collections-HashFunction.md)\[A!\] val\]
+# HashSet\[A: A, H: [HashFunction](collections-HashFunction)\[A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L5)</span>
 
 A set, built on top of a HashMap. This is implemented as map of an alias of
@@ -12,7 +12,7 @@ class ref HashSet[A: A, H: HashFunction[A!] val] is
 
 #### Implements
 
-* [Comparable](builtin-Comparable.md)\[[HashSet](collections-HashSet.md)\[A, H\] box\] ref
+* [Comparable](builtin-Comparable)\[[HashSet](collections-HashSet)\[A, H\] box\] ref
 
 ---
 
@@ -32,11 +32,11 @@ new ref create(
 ```
 #### Parameters
 
-*   prealloc: [USize](builtin-USize.md) val = 8
+*   prealloc: [USize](builtin-USize) val = 8
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[A, H\] ref^
+* [HashSet](collections-HashSet)\[A, H\] ref^
 
 ---
 
@@ -56,7 +56,7 @@ fun box size()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -74,7 +74,7 @@ fun box space()
 
 #### Returns
 
-* [USize](builtin-USize.md) val
+* [USize](builtin-USize) val
 
 ---
 
@@ -118,7 +118,7 @@ fun box contains(
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -136,7 +136,7 @@ fun ref clear()
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -158,7 +158,7 @@ fun ref set(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -180,7 +180,7 @@ fun ref unset(
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -221,15 +221,15 @@ fun ref union(
 ```
 #### Parameters
 
-*   that: [Iterator](builtin-Iterator.md)\[A^\] ref
+*   that: [Iterator](builtin-Iterator)\[A^\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### intersect\[optional K: [HashFunction](collections-HashFunction.md)\[box->A!\] val\]
+### intersect\[optional K: [HashFunction](collections-HashFunction)\[box->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L75)</span>
 
 
@@ -243,11 +243,11 @@ fun ref intersect[optional K: HashFunction[box->A!] val](
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[box->A!, K\] ref
+*   that: [HashSet](collections-HashSet)\[box->A!, K\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -266,11 +266,11 @@ fun ref difference(
 ```
 #### Parameters
 
-*   that: [Iterator](builtin-Iterator.md)\[A^\] ref
+*   that: [Iterator](builtin-Iterator)\[A^\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
@@ -288,15 +288,15 @@ fun ref remove(
 ```
 #### Parameters
 
-*   that: [Iterator](builtin-Iterator.md)\[box->A!\] ref
+*   that: [Iterator](builtin-Iterator)\[box->A!\] ref
 
 #### Returns
 
-* [None](builtin-None.md) val
+* [None](builtin-None) val
 
 ---
 
-### add\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### add\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L116)</span>
 
 
@@ -314,11 +314,11 @@ fun box add[optional K: HashFunction[this->A!] val](
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
-### sub\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### sub\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L125)</span>
 
 
@@ -336,11 +336,11 @@ fun box sub[optional K: HashFunction[this->A!] val](
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
-### op_or\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### op_or\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L134)</span>
 
 
@@ -354,15 +354,15 @@ fun box op_or[optional K: HashFunction[this->A!] val](
 ```
 #### Parameters
 
-*   that: this->[HashSet](collections-HashSet.md)\[A, H\] ref
+*   that: this->[HashSet](collections-HashSet)\[A, H\] ref
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
-### op_and\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### op_and\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L148)</span>
 
 
@@ -376,15 +376,15 @@ fun box op_and[optional K: HashFunction[this->A!] val](
 ```
 #### Parameters
 
-*   that: this->[HashSet](collections-HashSet.md)\[A, H\] ref
+*   that: this->[HashSet](collections-HashSet)\[A, H\] ref
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
-### op_xor\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### op_xor\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L165)</span>
 
 
@@ -398,15 +398,15 @@ fun box op_xor[optional K: HashFunction[this->A!] val](
 ```
 #### Parameters
 
-*   that: this->[HashSet](collections-HashSet.md)\[A, H\] ref
+*   that: this->[HashSet](collections-HashSet)\[A, H\] ref
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
-### without\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### without\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L191)</span>
 
 
@@ -420,15 +420,15 @@ fun box without[optional K: HashFunction[this->A!] val](
 ```
 #### Parameters
 
-*   that: this->[HashSet](collections-HashSet.md)\[A, H\] ref
+*   that: this->[HashSet](collections-HashSet)\[A, H\] ref
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
-### clone\[optional K: [HashFunction](collections-HashFunction.md)\[this->A!\] val\]
+### clone\[optional K: [HashFunction](collections-HashFunction)\[this->A!\] val\]
 <span class="source-link">[[Source]](src/collections/set.md#L209)</span>
 
 
@@ -443,7 +443,7 @@ fun box clone[optional K: HashFunction[this->A!] val]()
 
 #### Returns
 
-* [HashSet](collections-HashSet.md)\[this->A!, K\] ref^
+* [HashSet](collections-HashSet)\[this->A!, K\] ref^
 
 ---
 
@@ -461,11 +461,11 @@ fun box eq(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -483,11 +483,11 @@ fun box ne(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -506,11 +506,11 @@ fun box lt(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -528,11 +528,11 @@ fun box le(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -551,11 +551,11 @@ fun box gt(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -573,11 +573,11 @@ fun box ge(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* [Bool](builtin-Bool.md) val
+* [Bool](builtin-Bool) val
 
 ---
 
@@ -596,11 +596,11 @@ fun box next_index(
 ```
 #### Parameters
 
-*   prev: [USize](builtin-USize.md) val = call
+*   prev: [USize](builtin-USize) val = call
 
 #### Returns
 
-* [USize](builtin-USize.md) val ?
+* [USize](builtin-USize) val ?
 
 ---
 
@@ -619,7 +619,7 @@ fun box index(
 ```
 #### Parameters
 
-*   i: [USize](builtin-USize.md) val
+*   i: [USize](builtin-USize) val
 
 #### Returns
 
@@ -641,7 +641,7 @@ fun box values()
 
 #### Returns
 
-* [SetValues](collections-SetValues.md)\[A, H, this->[HashSet](collections-HashSet.md)\[A, H\] ref\] ref^
+* [SetValues](collections-SetValues)\[A, H, this->[HashSet](collections-HashSet)\[A, H\] ref\] ref^
 
 ---
 
@@ -656,11 +656,11 @@ fun box compare(
 ```
 #### Parameters
 
-*   that: [HashSet](collections-HashSet.md)\[A, H\] box
+*   that: [HashSet](collections-HashSet)\[A, H\] box
 
 #### Returns
 
-* ([Less](builtin-Less.md) val | [Equal](builtin-Equal.md) val | [Greater](builtin-Greater.md) val)
+* ([Less](builtin-Less) val | [Equal](builtin-Equal) val | [Greater](builtin-Greater) val)
 
 ---
 

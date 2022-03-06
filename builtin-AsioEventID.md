@@ -7,7 +7,7 @@ type AsioEventID is
 
 #### Type Alias For
 
-* [Pointer](builtin-Pointer.md)\[[AsioEvent](builtin-AsioEvent.md) val\] tag
+* [Pointer](builtin-Pointer)\[[AsioEvent](builtin-AsioEvent) val\] tag
 
 ---
 
