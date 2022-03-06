@@ -1,5 +1,5 @@
 # Mpf
-<span class="source-link">[[Source]](src/gmp/mpf#L24)</span>
+<span class="source-link">[[Source]](src/gmp/mpf)</span>
 
 mpf_t wrapper class
 
